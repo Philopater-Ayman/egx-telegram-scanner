@@ -1,10 +1,10 @@
 # Automation Status
 
-Generated UTC: 2026-11-29T14:32:57.396275+00:00
-Generated Cairo: 2026-11-29 16:32
-Scan phase: Pre-market risk check
-Run timing: target 08:45 Cairo | generated Cairo 2026-11-29 16:32 | cron 45 5 * * 0-4
-Trigger: scheduled cron=45 5 * * 0-4 mapped to pre_market; Cairo now 2026-11-29 16:31
+Generated UTC: 2026-11-29T15:29:03.056719+00:00
+Generated Cairo: 2026-11-29 17:29
+Scan phase: Open liquidity confirmation
+Run timing: target 09:15 Cairo | generated Cairo 2026-11-29 17:29 | cron 15 6 * * 0-4
+Trigger: scheduled cron=15 6 * * 0-4 mapped to open_confirm; Cairo now 2026-11-29 17:27
 Market calendar: OPEN | Default Sunday-Thursday calendar | 10:00-14:30
 Telegram sent: True
 
@@ -20,5 +20,5 @@ Telegram sent: True
 - Mubasher delayed current rows used: 0/186
 - Current/Yahoo technical mismatches blocked: 0/186
 - DirectFN public table rows available, health only: 258
-- DirectFN public table as of: 2026-11-29T14:31:17.605222+00:00
+- DirectFN public table as of: 2026-11-29T15:27:37.346728+00:00
 - DirectFN error: none
