@@ -1,10 +1,10 @@
 # Telegram-First EGX Scanner Report
 
-Scan phase: Pre-market risk check
-Generated UTC: 2026-11-30T17:26:10.850306+00:00
-Generated Cairo: 2026-11-30 19:26
-Run timing: target 08:45 Cairo | generated Cairo 2026-11-30 19:26 | cron 45 5 * * 0-4
-Trigger: scheduled cron=45 5 * * 0-4 mapped to pre_market; Cairo now 2026-11-30 19:24
+Scan phase: Open liquidity confirmation
+Generated UTC: 2026-11-30T19:01:40.250571+00:00
+Generated Cairo: 2026-11-30 21:01
+Run timing: target 09:15 Cairo | generated Cairo 2026-11-30 21:01 | cron 15 6 * * 0-4
+Trigger: scheduled cron=15 6 * * 0-4 mapped to open_confirm; Cairo now 2026-11-30 20:59
 
 ## Control Center
 - Action tickets: 0 prioritized signal(s)
