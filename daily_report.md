@@ -1,16 +1,16 @@
 # Telegram-First EGX Scanner Report
 
-Scan phase: Post-close tomorrow tickets
-Generated UTC: 2026-12-02T11:02:05.427868+00:00
-Generated Cairo: 2026-12-02 13:02
-Run timing: target 15:30 Cairo | generated Cairo 2026-12-02 13:02 | cron 30 12 * * 0-4
-Trigger: scheduled cron=30 12 * * 0-4 mapped to post_close; Cairo now 2026-12-02 13:01
+Scan phase: Evening tomorrow plan
+Generated UTC: 2026-12-02T14:00:10.858309+00:00
+Generated Cairo: 2026-12-02 16:00
+Run timing: target 19:30 Cairo | generated Cairo 2026-12-02 16:00 | cron 30 16 * * 0-4
+Trigger: scheduled cron=30 16 * * 0-4 mapped to evening_plan; Cairo now 2026-12-02 15:59
 
 ## Control Center
 - Action tickets: 0 prioritized signal(s)
 - BUY-ready candidates: 57
-- Data quality issues: 5
-- Tradeable price/liquidity tickers: 185/185
+- Data quality issues: 4
+- Tradeable price/liquidity tickers: 186/186
 - Top sector: Technology & Distribution
 
 ## Market Context
@@ -36,11 +36,11 @@ Trigger: scheduled cron=30 12 * * 0-4 mapped to post_close; Cairo now 2026-12-02
 - Summary: OpenRouter narrative failed; local scanner summary used.
 
 ## Top Liquidity Spikes
-- ASCM.CA: spike=8.65 liquidity=172707631.08 outlook=BULLISH_WATCH score=84.97 buy_ready=True
+- ASCM.CA: spike=8.65 liquidity=172707631.08 outlook=BULLISH_WATCH score=84.82 buy_ready=True
 - SCTS.CA: spike=7.12 liquidity=29798154.04 outlook=BULLISH_WATCH score=96.8 buy_ready=True
-- AFDI.CA: spike=6.45 liquidity=46892634.85 outlook=BULLISH_WATCH score=78.97 buy_ready=True
-- ALUM.CA: spike=6.43 liquidity=23823903.13 outlook=BULLISH_WATCH score=79.97 buy_ready=True
-- SDTI.CA: spike=4.97 liquidity=125515900.0 outlook=BULLISH_WATCH score=82.97 buy_ready=True
+- AFDI.CA: spike=6.45 liquidity=46892634.85 outlook=BULLISH_WATCH score=78.82 buy_ready=True
+- ALUM.CA: spike=6.43 liquidity=23823903.13 outlook=BULLISH_WATCH score=79.82 buy_ready=True
+- SDTI.CA: spike=4.97 liquidity=125515900.0 outlook=BULLISH_WATCH score=82.82 buy_ready=True
 
 ## Sector Leaderboard
 - #1 Technology & Distribution: score=21.0 5d=11.81% 20d=28.98% aboveMA50=100.0%
@@ -74,22 +74,21 @@ Trigger: scheduled cron=30 12 * * 0-4 mapped to post_close; Cairo now 2026-12-02
 
 ## BUY-Ready Candidates
 - RAYA.CA: rank=35.38 outlook=BULLISH_WATCH outlook_score=99 sector_rank=1 price=6.72 support=5.05 resistance=6.75 liquidity=124872151.62
-- ASCM.CA: rank=33.4 outlook=BULLISH_WATCH outlook_score=84.97 sector_rank=10 price=55.85 support=41.16 resistance=61.9 liquidity=172707631.08
-- SDTI.CA: rank=33.4 outlook=BULLISH_WATCH outlook_score=82.97 sector_rank=10 price=95.0 support=80.22 resistance=97.96 liquidity=125515900.0
+- ASCM.CA: rank=33.4 outlook=BULLISH_WATCH outlook_score=84.82 sector_rank=10 price=55.85 support=41.16 resistance=61.9 liquidity=172707631.08
+- SDTI.CA: rank=33.4 outlook=BULLISH_WATCH outlook_score=82.82 sector_rank=10 price=95.0 support=80.22 resistance=97.96 liquidity=125515900.0
 - CIEB.CA: rank=31.44 outlook=BULLISH_WATCH outlook_score=89.81 sector_rank=13 price=23.52 support=21.9 resistance=23.95 liquidity=25768747.7
 - KABO.CA: rank=31.4 outlook=BULLISH_WATCH outlook_score=80.5 sector_rank=6 price=8.21 support=6.46 resistance=8.22 liquidity=94202812.99
 - SCTS.CA: rank=31.4 outlook=BULLISH_WATCH outlook_score=96.8 sector_rank=5 price=516.03 support=445.25 resistance=547.9 liquidity=29798154.04
-- AFDI.CA: rank=31.4 outlook=BULLISH_WATCH outlook_score=78.97 sector_rank=10 price=51.79 support=40.0 resistance=53.99 liquidity=46892634.85
+- AFDI.CA: rank=31.4 outlook=BULLISH_WATCH outlook_score=78.82 sector_rank=10 price=51.79 support=40.0 resistance=53.99 liquidity=46892634.85
 - TMGH.CA: rank=30.7 outlook=BULLISH_WATCH outlook_score=100 sector_rank=3 price=87.0 support=76.6 resistance=89.0 liquidity=585959442.0
-- ICID.CA: rank=30.6 outlook=BULLISH_WATCH outlook_score=88.97 sector_rank=10 price=17.79 support=16.01 resistance=18.5 liquidity=9401197.14
-- ALUM.CA: rank=30.4 outlook=BULLISH_WATCH outlook_score=79.97 sector_rank=10 price=20.8 support=17.13 resistance=22.5 liquidity=23823903.13
+- ICID.CA: rank=30.6 outlook=BULLISH_WATCH outlook_score=88.82 sector_rank=10 price=17.79 support=16.01 resistance=18.5 liquidity=9401197.14
+- ALUM.CA: rank=30.4 outlook=BULLISH_WATCH outlook_score=79.82 sector_rank=10 price=20.8 support=17.13 resistance=22.5 liquidity=23823903.13
 
 ## Data Quality Issues
 - EKHO.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - CSAG.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - ANFI.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - ARVA.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
-- GTWL.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 
 ## Ranked Scanner Results
 - AALR.CA: score=20.46 buy_ready=False sector_rank=10 price=231.0 support=201.06 resistance=269.99 source=Yahoo Finance as_of=2026-11-30T22:00:00+00:00 freshness=FRESH RSI=40.63 liquidity=9061899.0 spike=0.51
@@ -182,6 +181,7 @@ Trigger: scheduled cron=30 12 * * 0-4 mapped to post_close; Cairo now 2026-12-02
 - GMCI.CA: score=8.75 buy_ready=False sector_rank=10 price=1.58 support=1.36 resistance=1.75 source=Yahoo Finance as_of=2026-11-30T22:00:00+00:00 freshness=FRESH RSI=53.19 liquidity=353659.31 spike=0.97
 - GRCA.CA: score=24.67 buy_ready=True sector_rank=10 price=33.8 support=25.0 resistance=37.32 source=Yahoo Finance as_of=2026-11-30T22:00:00+00:00 freshness=FRESH RSI=52.41 liquidity=9274685.99 spike=0.56
 - GSSC.CA: score=4.78 buy_ready=False sector_rank=10 price=232.05 support=223.0 resistance=296.0 source=Yahoo Finance as_of=2026-11-30T22:00:00+00:00 freshness=FRESH RSI=21.42 liquidity=1382089.82 spike=0.53
+- GTWL.CA: score=19.4 buy_ready=False sector_rank=10 price=120.0 support=118.55 resistance=158.99 source=Yahoo Finance as_of=2026-11-30T22:00:00+00:00 freshness=FRESH RSI=36.74 liquidity=78115920.0 spike=0.35
 - HDBK.CA: score=18.32 buy_ready=False sector_rank=13 price=102.58 support=93.2 resistance=111.2 source=Yahoo Finance as_of=2026-11-30T22:00:00+00:00 freshness=FRESH RSI=49.61 liquidity=24994540.67 spike=0.49
 - HELI.CA: score=22.4 buy_ready=False sector_rank=3 price=6.64 support=6.03 resistance=7.2 source=Yahoo Finance as_of=2026-11-30T22:00:00+00:00 freshness=FRESH RSI=40.32 liquidity=43557203.92 spike=0.73
 - HRHO.CA: score=26.68 buy_ready=True sector_rank=9 price=26.74 support=21.87 resistance=27.36 source=Yahoo Finance as_of=2026-11-30T22:00:00+00:00 freshness=FRESH RSI=59.83 liquidity=162384504.67 spike=1.14

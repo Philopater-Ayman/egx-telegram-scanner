@@ -1,24 +1,24 @@
 # Provider Status
 
-Generated UTC: 2026-12-02T11:02:10.831189+00:00
-Generated Cairo: 2026-12-02 13:02
-- Scan phase: Post-close tomorrow tickets
-- Run timing: target 15:30 Cairo | generated Cairo 2026-12-02 13:02 | cron 30 12 * * 0-4
-- Trigger: scheduled cron=30 12 * * 0-4 mapped to post_close; Cairo now 2026-12-02 13:01
+Generated UTC: 2026-12-02T14:00:12.540650+00:00
+Generated Cairo: 2026-12-02 16:00
+- Scan phase: Evening tomorrow plan
+- Run timing: target 19:30 Cairo | generated Cairo 2026-12-02 16:00 | cron 30 16 * * 0-4
+- Trigger: scheduled cron=30 16 * * 0-4 mapped to evening_plan; Cairo now 2026-12-02 15:59
 
 - Macro source: Market context unavailable
 - Macro freshness: MISSING
 - Macro trend: Unavailable
 - Market regime: EGX30 BULLISH / EGX70 BEARISH / sector breadth 38.1% / risk mode SELECTIVE_SWING_TRADES_ONLY
-- Market data: 185/185 tickers have tradeable current/delayed price data
-- Mubasher delayed current rows used: 0/185
-- Current/Yahoo technical mismatches blocked: 0/185
-- DirectFN public table health only, not trusted for action tickets: 250 rows | as_of=2026-12-02T11:01:13.369796+00:00 | error=none
-- Data quality issues: 5
+- Market data: 186/186 tickers have tradeable current/delayed price data
+- Mubasher delayed current rows used: 0/186
+- Current/Yahoo technical mismatches blocked: 0/186
+- DirectFN public table health only, not trusted for action tickets: 258 rows | as_of=2026-12-02T13:59:16.718909+00:00 | error=none
+- Data quality issues: 4
 - Evidence sources found: 0
 - AI narrative: OpenRouter ERROR (openai/gpt-oss-120b:free)
 - Telegram sent on latest run: True
-- Latest ticket id(s): 20261202T110210Z_HOLD_NONE
+- Latest ticket id(s): 20261202T140012Z_HOLD_NONE
 - Latest history write(s): /home/runner/work/egx-telegram-scanner/egx-telegram-scanner/trade_history.csv
 
 ## Warnings
@@ -26,7 +26,6 @@ Generated Cairo: 2026-12-02 13:02
 - CSAG.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - ANFI.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - ARVA.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
-- GTWL.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - Mubasher stock-page evidence failed for RAYA.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/RAYA
 - No Yahoo or Mubasher evidence found for RAYA.CA.
 - Evidence rejected for RAYA.CA: source text did not clearly match RAYA.CA / Raya Holding.
