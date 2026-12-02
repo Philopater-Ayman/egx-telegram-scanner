@@ -1,191 +1,191 @@
 timestamp_utc,Ticker,Sector,Data_Status,Provider,Liquidity_Source,Technical_Source_Status,Price_As_Of,Freshness,Volume,Daily_Liquidity_EGP,Issue,Recommended_Action
-2026-12-02T02:09:19.877656+00:00,COPR.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,199969669.0,91986049.41,,No action
-2026-12-02T02:09:19.877656+00:00,RAYA.CA,Technology & Distribution,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,10317469.0,66857199.32,,No action
-2026-12-02T02:09:19.877656+00:00,TMGH.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,11823373.0,1016810078.0,,No action
-2026-12-02T02:09:19.877656+00:00,EFID.CA,"Food, Beverages & Tobacco",OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,9989080.0,214765220.0,,No action
-2026-12-02T02:09:19.877656+00:00,ADIB.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,9189733.0,445426369.73,,No action
-2026-12-02T02:09:19.877656+00:00,AFDI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,845893.0,42294650.0,,No action
-2026-12-02T02:09:19.877656+00:00,ASCM.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2375965.0,130678075.0,,No action
-2026-12-02T02:09:19.877656+00:00,AJWA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,717243.0,223779816.0,,No action
-2026-12-02T02:09:19.877656+00:00,DAPH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,539225.0,49856743.01,,No action
-2026-12-02T02:09:19.877656+00:00,CIEB.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1223054.0,28472697.96,,No action
-2026-12-02T02:09:19.877656+00:00,FWRY.CA,Fintech & Payments,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,13914978.0,250469604.0,,No action
-2026-12-02T02:09:19.877656+00:00,AREH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,90195878.0,106431131.31,,No action
-2026-12-02T02:09:19.877656+00:00,UNIP.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,34463993.0,11338653.57,,No action
-2026-12-02T02:09:19.877656+00:00,LCSW.CA,Building Materials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1279001.0,53283181.46,,No action
-2026-12-02T02:09:19.877656+00:00,MICH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,414984.0,18948169.38,,No action
-2026-12-02T02:09:19.877656+00:00,HDBK.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,3611603.0,379001627.64,,No action
-2026-12-02T02:09:19.877656+00:00,EAST.CA,"Food, Beverages & Tobacco",OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,71433829.0,2437322169.18,,No action
-2026-12-02T02:09:19.877656+00:00,UNIT.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,542918.0,9273039.4,,No action
-2026-12-02T02:09:19.877656+00:00,ELKA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,13867501.0,20939926.38,,No action
-2026-12-02T02:09:19.877656+00:00,CAED.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,434323.0,45278172.75,,No action
-2026-12-02T02:09:19.877656+00:00,MOED.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,121194844.0,63506096.93,,No action
-2026-12-02T02:09:19.877656+00:00,ISMA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1180400.0,26110448.99,,No action
-2026-12-02T02:09:19.877656+00:00,EMFD.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,7052824.0,88865585.09,,No action
-2026-12-02T02:09:19.877656+00:00,MPRC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,710115.0,27474348.37,,No action
-2026-12-02T02:09:19.877656+00:00,PRDC.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2514795.0,17452677.44,,No action
-2026-12-02T02:09:19.877656+00:00,EFIH.CA,Fintech & Payments,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1167743.0,28960025.51,,No action
-2026-12-02T02:09:19.877656+00:00,MBSC.CA,Building Materials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,96911.0,34205705.73,,No action
-2026-12-02T02:09:19.877656+00:00,AFMC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,129367.0,18159245.16,,No action
-2026-12-02T02:09:19.877656+00:00,ELSH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1348909.0,15134759.34,,No action
-2026-12-02T02:09:19.877656+00:00,MPCI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,188821.0,62292046.75,,No action
-2026-12-02T02:09:19.877656+00:00,ZEOT.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1447963.0,18939355.93,,No action
-2026-12-02T02:09:19.877656+00:00,GIHD.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,794969.0,41258892.31,,No action
-2026-12-02T02:09:19.877656+00:00,IDRE.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,201491.0,8827320.99,,No action
-2026-12-02T02:09:19.877656+00:00,OBRI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,883679.0,21809197.99,,No action
-2026-12-02T02:09:19.877656+00:00,SAUD.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,402594.0,9179142.89,,No action
-2026-12-02T02:09:19.877656+00:00,ETRS.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2547059.0,28017649.0,,No action
-2026-12-02T02:09:19.877656+00:00,ETEL.CA,Telecommunications,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,34059608.0,4563987472.0,,No action
-2026-12-02T02:09:19.877656+00:00,GRCA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,339663.0,11416073.64,,No action
-2026-12-02T02:09:19.877656+00:00,CSAG.CA,Transportation & Logistics,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,285512.0,10720975.38,,No action
-2026-12-02T02:09:19.877656+00:00,ODIN.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,9003723.0,19448042.45,,No action
-2026-12-02T02:09:19.877656+00:00,CLHO.CA,Healthcare,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2086516.0,30776111.0,,No action
-2026-12-02T02:09:19.877656+00:00,MFPC.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,12415614.0,470551789.54,,No action
-2026-12-02T02:09:19.877656+00:00,FAIT.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,163113.0,8064306.5,,No action
-2026-12-02T02:09:19.877656+00:00,EEII.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,4474592.0,9217659.26,,No action
-2026-12-02T02:09:19.877656+00:00,CIRA.CA,Education,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,535384.0,20505206.79,,No action
-2026-12-02T02:09:19.877656+00:00,ISMQ.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,3683870.0,25787090.0,,No action
-2026-12-02T02:09:19.877656+00:00,OFH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,38034766.0,27955553.55,,No action
-2026-12-02T02:09:19.877656+00:00,SWDY.CA,Industrial Goods & Cables,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,315931.0,36967086.98,,No action
-2026-12-02T02:09:19.877656+00:00,ALCN.CA,Transportation & Logistics,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1605030.0,51072054.11,,No action
-2026-12-02T02:09:19.877656+00:00,SCEM.CA,Building Materials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,388460.0,38383731.65,,No action
-2026-12-02T02:09:19.877656+00:00,BIOC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,367427.0,142602087.59,,No action
-2026-12-02T02:09:19.877656+00:00,ENGC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,288920.0,10900951.47,,No action
-2026-12-02T02:09:19.877656+00:00,GDWA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,31156772.0,17136224.97,,No action
-2026-12-02T02:09:19.877656+00:00,HELI.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,11507893.0,77448120.11,,No action
-2026-12-02T02:09:19.877656+00:00,MASR.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,6601606.0,44494822.93,,No action
-2026-12-02T02:09:19.877656+00:00,ORHD.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,14691332.0,159400957.8,,No action
-2026-12-02T02:09:19.877656+00:00,HRHO.CA,Non-bank Financial Services,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,5300126.0,139393309.76,,No action
-2026-12-02T02:09:19.877656+00:00,KABO.CA,Textiles,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1544043.0,11503120.06,,No action
-2026-12-02T02:09:19.877656+00:00,ATLC.CA,Non-bank Financial Services,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1922506.0,10381532.58,,No action
-2026-12-02T02:09:19.877656+00:00,SKPC.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,3671396.0,55438081.0,,No action
-2026-12-02T02:09:19.877656+00:00,EGTS.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2398358.0,31394506.59,,No action
-2026-12-02T02:09:19.877656+00:00,SDTI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,294543.0,24741612.0,,No action
-2026-12-02T02:09:19.877656+00:00,ASPI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,72958688.0,24222283.49,,No action
-2026-12-02T02:09:19.877656+00:00,MEPA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,8215905.0,11584425.78,,No action
-2026-12-02T02:09:19.877656+00:00,EGAL.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,80070.0,24156318.5,,No action
-2026-12-02T02:09:19.877656+00:00,ARCC.CA,Building Materials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,260728.0,17507885.6,,No action
-2026-12-02T02:09:19.877656+00:00,MCQE.CA,Building Materials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,182423.0,32702971.99,,No action
-2026-12-02T02:09:19.877656+00:00,CCRS.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,5902607.0,12100344.07,,No action
-2026-12-02T02:09:19.877656+00:00,COSG.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,9107355.0,12750296.78,,No action
-2026-12-02T02:09:19.877656+00:00,DTPP.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,321582.0,19044086.43,,No action
-2026-12-02T02:09:19.877656+00:00,INFI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,383750.0,52408740.31,,No action
-2026-12-02T02:09:19.877656+00:00,MCRO.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,70556500.0,92429010.96,,No action
-2026-12-02T02:09:19.877656+00:00,ZMID.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,19010771.0,126421628.96,,No action
-2026-12-02T02:09:19.877656+00:00,EXPA.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1922343.0,26893578.13,,No action
-2026-12-02T02:09:19.877656+00:00,RREI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,3432470.0,9576591.17,,No action
-2026-12-02T02:09:19.877656+00:00,PHTV.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,6722.0,2259196.96,,No action
-2026-12-02T02:09:19.877656+00:00,OCDI.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1277305.0,31345065.87,,No action
-2026-12-02T02:09:19.877656+00:00,ABUK.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,4690348.0,337705056.0,,No action
-2026-12-02T02:09:19.877656+00:00,MTIE.CA,Automotive & Distribution,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1907549.0,13009484.51,,No action
-2026-12-02T02:09:19.877656+00:00,MOIN.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,160689.0,5140441.07,,No action
-2026-12-02T02:09:19.877656+00:00,PRCL.CA,Building Materials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2167730.0,42444153.23,,No action
-2026-12-02T02:09:19.877656+00:00,SNFC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,449622.0,5040262.64,,No action
-2026-12-02T02:09:19.877656+00:00,PHAR.CA,Healthcare,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,373384.0,38794598.17,,No action
-2026-12-02T02:09:19.877656+00:00,MENA.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,692580.0,4626434.28,,No action
-2026-12-02T02:09:19.877656+00:00,EHDR.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,3803608.0,8291865.69,,No action
-2026-12-02T02:09:19.877656+00:00,ROTO.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,251905.0,8390955.9,,No action
-2026-12-02T02:09:19.877656+00:00,ATQA.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,7488404.0,71738909.75,,No action
-2026-12-02T02:09:19.877656+00:00,CANA.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,696713.0,22852185.87,,No action
-2026-12-02T02:09:19.877656+00:00,AMES.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,7111685.0,288023242.5,,No action
-2026-12-02T02:09:19.877656+00:00,IRON.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,418789.0,10231015.4,,No action
-2026-12-02T02:09:19.877656+00:00,ELEC.CA,Industrial Goods & Cables,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,9643807.0,15622967.39,,No action
-2026-12-02T02:09:19.877656+00:00,CERA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,19923879.0,21119310.6,,No action
-2026-12-02T02:09:19.877656+00:00,DSCW.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,8754835.0,12957155.97,,No action
-2026-12-02T02:09:19.877656+00:00,MAAL.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,3554504.0,22713280.09,,No action
-2026-12-02T02:09:19.877656+00:00,NCCW.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2267852.0,12178364.98,,No action
-2026-12-02T02:09:19.877656+00:00,UEGC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,12156273.0,17748159.04,,No action
-2026-12-02T02:09:19.877656+00:00,COMI.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,6420543.0,796147332.0,,No action
-2026-12-02T02:09:19.877656+00:00,ACGC.CA,Textiles,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,284182.0,3876242.58,,No action
-2026-12-02T02:09:19.877656+00:00,ISPH.CA,Healthcare,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,4264822.0,43373240.07,,No action
-2026-12-02T02:09:19.877656+00:00,EGCH.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2959042.0,30300589.4,,No action
-2026-12-02T02:09:19.877656+00:00,GBCO.CA,Automotive & Distribution,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1370850.0,30049032.1,,No action
-2026-12-02T02:09:19.877656+00:00,MPCO.CA,Agriculture & Food Production,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,22376231.0,43186124.66,,No action
-2026-12-02T02:09:19.877656+00:00,ORWE.CA,Textiles,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,661165.0,16238212.05,,No action
-2026-12-02T02:09:19.877656+00:00,RUBX.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1409447.0,18111394.49,,No action
-2026-12-02T02:09:19.877656+00:00,GGCC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,16508714.0,8964231.42,,No action
-2026-12-02T02:09:19.877656+00:00,TALM.CA,Education,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,243587.0,4930200.82,,No action
-2026-12-02T02:09:19.877656+00:00,MILS.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,49786.0,6919756.41,,No action
-2026-12-02T02:09:19.877656+00:00,ICID.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,147155.0,2619358.89,,No action
-2026-12-02T02:09:19.877656+00:00,CCAP.CA,Investment Holding,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,87382469.0,507692139.89,,No action
-2026-12-02T02:09:19.877656+00:00,NIPH.CA,Healthcare,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,297811.0,83390061.02,,No action
-2026-12-02T02:09:19.877656+00:00,RACC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,801397.0,6595496.94,,No action
-2026-12-02T02:09:19.877656+00:00,MOSC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,9083.0,2574122.14,,No action
-2026-12-02T02:09:19.877656+00:00,PHDC.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,16043760.0,179208800.42,,No action
-2026-12-02T02:09:19.877656+00:00,SPIN.CA,Textiles,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,155631.0,2438737.78,,No action
-2026-12-02T02:09:19.877656+00:00,EPCO.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,683476.0,5891563.04,,No action
-2026-12-02T02:09:19.877656+00:00,ACAMD.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,24220172.0,47229336.55,,No action
-2026-12-02T02:09:19.877656+00:00,DEIN.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,0.0,0.0,Latest volume is missing or zero.,Review manually
-2026-12-02T02:09:19.877656+00:00,CNFN.CA,Non-bank Financial Services,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1444434.0,5763291.67,,No action
-2026-12-02T02:09:19.877656+00:00,ADPC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2495863.0,7362795.97,,No action
-2026-12-02T02:09:19.877656+00:00,SMFR.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,7966.0,1714442.53,,No action
-2026-12-02T02:09:19.877656+00:00,SUGR.CA,"Food, Beverages & Tobacco",OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,89956.0,4507695.21,,No action
-2026-12-02T02:09:19.877656+00:00,KWIN.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,76816.0,5313362.58,,No action
-2026-12-02T02:09:19.877656+00:00,CEFM.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,10099.0,1273180.93,,No action
-2026-12-02T02:09:19.877656+00:00,NHPS.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,119289.0,7088152.16,,No action
-2026-12-02T02:09:19.877656+00:00,EGSA.CA,Telecommunications,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,0.0,0.0,Latest volume is missing or zero.,Review manually
-2026-12-02T02:09:19.877656+00:00,MIPH.CA,Healthcare,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1309.0,1039254.36,,No action
-2026-12-02T02:09:19.877656+00:00,EGAS.CA,Energy & Petrochemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,81249.0,4062450.0,,No action
-2026-12-02T02:09:19.877656+00:00,BINV.CA,Investment Holding,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,91808.0,4875922.94,,No action
-2026-12-02T02:09:19.877656+00:00,ARAB.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1680325.0,485613.93,,No action
-2026-12-02T02:09:19.877656+00:00,DOMT.CA,"Food, Beverages & Tobacco",OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,55207.0,1360300.45,,No action
-2026-12-02T02:09:19.877656+00:00,MOIL.CA,Energy & Petrochemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,52695.0,35674.51,,No action
-2026-12-02T02:09:19.877656+00:00,KZPC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1807170.0,19824655.38,,No action
-2026-12-02T02:09:19.877656+00:00,NINH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,332414.0,5125823.91,,No action
-2026-12-02T02:09:19.877656+00:00,BTFH.CA,Non-bank Financial Services,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,36851807.0,82179530.31,,No action
-2026-12-02T02:09:19.877656+00:00,POUL.CA,"Food, Beverages & Tobacco",OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,13525942.0,96575224.07,,No action
-2026-12-02T02:09:19.877656+00:00,NEDA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,85221.0,209643.66,,No action
-2026-12-02T02:09:19.877656+00:00,OIH.CA,Investment Holding,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,51679783.0,81654059.36,,No action
-2026-12-02T02:09:19.877656+00:00,FERC.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,48696.0,3165240.0,,No action
-2026-12-02T02:09:19.877656+00:00,EOSB.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,31464.0,50657.04,,No action
-2026-12-02T02:09:19.877656+00:00,AMER.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,16394814.0,61152656.53,,No action
-2026-12-02T02:09:19.877656+00:00,GTWL.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,887003.0,107185439.27,,No action
-2026-12-02T02:09:19.877656+00:00,RTVC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,0.0,0.0,Latest volume is missing or zero.,Review manually
-2026-12-02T02:09:19.877656+00:00,SIPC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,4716421.0,22638821.7,,No action
-2026-12-02T02:09:19.877656+00:00,OLFI.CA,"Food, Beverages & Tobacco",OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,94849.0,1939662.12,,No action
-2026-12-02T02:09:19.877656+00:00,RMDA.CA,Healthcare,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,3050336.0,15648224.03,,No action
-2026-12-02T02:09:19.877656+00:00,MFSC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,46433.0,1650693.11,,No action
-2026-12-02T02:09:19.877656+00:00,AMOC.CA,Energy & Petrochemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,5756644.0,69137295.76,,No action
-2026-12-02T02:09:19.877656+00:00,AALR.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,19214.0,4380792.0,,No action
-2026-12-02T02:09:19.877656+00:00,EFIC.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,38301.0,6008277.68,,No action
-2026-12-02T02:09:19.877656+00:00,SEIG.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,4913.0,1074817.03,,No action
-2026-12-02T02:09:19.877656+00:00,LUTS.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,59283816.0,38415912.88,,No action
-2026-12-02T02:09:19.877656+00:00,SVCE.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,4821162.0,42185167.5,,No action
-2026-12-02T02:09:19.877656+00:00,JUFO.CA,"Food, Beverages & Tobacco",OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,660719.0,14767069.9,,No action
-2026-12-02T02:09:19.877656+00:00,EGBE.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,254125.0,124267.12,,No action
-2026-12-02T02:09:19.877656+00:00,EBSC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,455781.0,697344.92,,No action
-2026-12-02T02:09:19.877656+00:00,ECAP.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,15171.0,433587.18,,No action
-2026-12-02T02:09:19.877656+00:00,ALUM.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,115801.0,2250013.47,,No action
-2026-12-02T02:09:19.877656+00:00,RAKT.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,7797.0,175198.58,,No action
-2026-12-02T02:09:19.877656+00:00,FAITA.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,6314.0,6351.88,,No action
-2026-12-02T02:09:19.877656+00:00,EPPK.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,0.0,0.0,Latest volume is missing or zero.,Review manually
-2026-12-02T02:09:19.877656+00:00,SCFM.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,8451.0,1833782.54,,No action
-2026-12-02T02:09:19.877656+00:00,PRMH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1774660.0,3638052.92,,No action
-2026-12-02T02:09:19.877656+00:00,WKOL.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,9097.0,1522110.11,,No action
-2026-12-02T02:09:19.877656+00:00,CICH.CA,Non-bank Financial Services,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,135738.0,1383170.16,,No action
-2026-12-02T02:09:19.877656+00:00,NAHO.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,247383.0,29933.34,,No action
-2026-12-02T02:09:19.877656+00:00,TRTO.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,8163.0,489.78,,No action
-2026-12-02T02:09:19.877656+00:00,APSW.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,62431.0,462613.7,,No action
-2026-12-02T02:09:19.877656+00:00,OCPH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,4597.0,881980.42,,No action
-2026-12-02T02:09:19.877656+00:00,EALR.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2954.0,868800.9,,No action
-2026-12-02T02:09:19.877656+00:00,AXPH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1254.0,1648972.34,,No action
-2026-12-02T02:09:19.877656+00:00,WCDF.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,492.0,250378.8,,No action
-2026-12-02T02:09:19.877656+00:00,MHOT.CA,Tourism & Leisure,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,175662.0,2712221.21,,No action
-2026-12-02T02:09:19.877656+00:00,SPMD.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,12707252.0,4155271.3,,No action
-2026-12-02T02:09:19.877656+00:00,UEFM.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1600.0,759600.0,,No action
-2026-12-02T02:09:19.877656+00:00,AMIA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,290572.0,4628812.05,,No action
-2026-12-02T02:09:19.877656+00:00,GMCI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,147010.0,226395.39,,No action
-2026-12-02T02:09:19.877656+00:00,ORAS.CA,Industrial Goods & Construction,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,0.0,0.0,Latest volume is missing or zero.,Review manually
-2026-12-02T02:09:19.877656+00:00,ELNA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,514.0,21217.92,,No action
-2026-12-02T02:09:19.877656+00:00,CFGH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,374.0,40.02,,No action
-2026-12-02T02:09:19.877656+00:00,EASB.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,567870.0,3208465.55,,No action
-2026-12-02T02:09:19.877656+00:00,IFAP.CA,Agriculture & Food Production,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,174474.0,2795073.56,,No action
-2026-12-02T02:09:19.877656+00:00,CPCI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,3126.0,1689071.63,,No action
-2026-12-02T02:09:19.877656+00:00,ADCI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,6300.0,1509858.02,,No action
-2026-12-02T02:09:19.877656+00:00,GSSC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,6618.0,1506653.9,,No action
-2026-12-02T02:09:19.877656+00:00,EDFM.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1356.0,477732.36,,No action
-2026-12-02T02:09:19.877656+00:00,ELWA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1169908.0,1321996.03,,No action
-2026-12-02T02:09:19.877656+00:00,SCTS.CA,Education,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2360.0,1085812.39,,No action
-2026-12-02T02:09:19.877656+00:00,EKHO.CA,Energy & Petrochemicals,FAILED,Yahoo EKHO.CA / manual_market_data.csv,,,,MISSING,0.0,0.0,No usable market data returned. Check Yahoo symbol or add a manual fallback row.,Check Yahoo symbol or add manual_market_data.csv row
-2026-12-02T02:09:19.877656+00:00,ANFI.CA,General / Verified EGX Expansion,FAILED,Yahoo ANFI.CA / manual_market_data.csv,,,,MISSING,0.0,0.0,No usable market data returned. Check Yahoo symbol or add a manual fallback row.,Check Yahoo symbol or add manual_market_data.csv row
-2026-12-02T02:09:19.877656+00:00,ARVA.CA,General / Verified EGX Expansion,FAILED,Yahoo ARVA.CA / manual_market_data.csv,,,,MISSING,0.0,0.0,No usable market data returned. Check Yahoo symbol or add a manual fallback row.,Check Yahoo symbol or add manual_market_data.csv row
+2026-12-02T05:19:15.459424+00:00,COPR.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,199969669.0,91986049.41,,No action
+2026-12-02T05:19:15.459424+00:00,RAYA.CA,Technology & Distribution,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,10317469.0,66857199.32,,No action
+2026-12-02T05:19:15.459424+00:00,TMGH.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,11823373.0,1016810078.0,,No action
+2026-12-02T05:19:15.459424+00:00,EFID.CA,"Food, Beverages & Tobacco",OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,9989080.0,214765220.0,,No action
+2026-12-02T05:19:15.459424+00:00,ADIB.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,9189733.0,445426369.73,,No action
+2026-12-02T05:19:15.459424+00:00,AFDI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,845893.0,42294650.0,,No action
+2026-12-02T05:19:15.459424+00:00,ASCM.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2375965.0,130678075.0,,No action
+2026-12-02T05:19:15.459424+00:00,AJWA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,717243.0,223779816.0,,No action
+2026-12-02T05:19:15.459424+00:00,DAPH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,539225.0,49856743.01,,No action
+2026-12-02T05:19:15.459424+00:00,CIEB.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1223054.0,28472697.96,,No action
+2026-12-02T05:19:15.459424+00:00,FWRY.CA,Fintech & Payments,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,13914978.0,250469604.0,,No action
+2026-12-02T05:19:15.459424+00:00,AREH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,90195878.0,106431131.31,,No action
+2026-12-02T05:19:15.459424+00:00,UNIP.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,34463993.0,11338653.57,,No action
+2026-12-02T05:19:15.459424+00:00,LCSW.CA,Building Materials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1279001.0,53283181.46,,No action
+2026-12-02T05:19:15.459424+00:00,MICH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,414984.0,18948169.38,,No action
+2026-12-02T05:19:15.459424+00:00,HDBK.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,3611603.0,379001627.64,,No action
+2026-12-02T05:19:15.459424+00:00,EAST.CA,"Food, Beverages & Tobacco",OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,71433829.0,2437322169.18,,No action
+2026-12-02T05:19:15.459424+00:00,UNIT.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,542918.0,9273039.4,,No action
+2026-12-02T05:19:15.459424+00:00,ELKA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,13867501.0,20939926.38,,No action
+2026-12-02T05:19:15.459424+00:00,CAED.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,434323.0,45278172.75,,No action
+2026-12-02T05:19:15.459424+00:00,MOED.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,121194844.0,63506096.93,,No action
+2026-12-02T05:19:15.459424+00:00,ISMA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1180400.0,26110448.99,,No action
+2026-12-02T05:19:15.459424+00:00,EMFD.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,7052824.0,88865585.09,,No action
+2026-12-02T05:19:15.459424+00:00,MPRC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,710115.0,27474348.37,,No action
+2026-12-02T05:19:15.459424+00:00,PRDC.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2514795.0,17452677.44,,No action
+2026-12-02T05:19:15.459424+00:00,EFIH.CA,Fintech & Payments,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1167743.0,28960025.51,,No action
+2026-12-02T05:19:15.459424+00:00,MBSC.CA,Building Materials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,96911.0,34205705.73,,No action
+2026-12-02T05:19:15.459424+00:00,AFMC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,129367.0,18159245.16,,No action
+2026-12-02T05:19:15.459424+00:00,ELSH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1348909.0,15134759.34,,No action
+2026-12-02T05:19:15.459424+00:00,MPCI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,188821.0,62292046.75,,No action
+2026-12-02T05:19:15.459424+00:00,ZEOT.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1447963.0,18939355.93,,No action
+2026-12-02T05:19:15.459424+00:00,GIHD.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,794969.0,41258892.31,,No action
+2026-12-02T05:19:15.459424+00:00,IDRE.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,201491.0,8827320.99,,No action
+2026-12-02T05:19:15.459424+00:00,OBRI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,883679.0,21809197.99,,No action
+2026-12-02T05:19:15.459424+00:00,SAUD.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,402594.0,9179142.89,,No action
+2026-12-02T05:19:15.459424+00:00,ETRS.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2547059.0,28017649.0,,No action
+2026-12-02T05:19:15.459424+00:00,ETEL.CA,Telecommunications,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,34059608.0,4563987472.0,,No action
+2026-12-02T05:19:15.459424+00:00,GRCA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,339663.0,11416073.64,,No action
+2026-12-02T05:19:15.459424+00:00,CSAG.CA,Transportation & Logistics,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,285512.0,10720975.38,,No action
+2026-12-02T05:19:15.459424+00:00,ODIN.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,9003723.0,19448042.45,,No action
+2026-12-02T05:19:15.459424+00:00,CLHO.CA,Healthcare,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2086516.0,30776111.0,,No action
+2026-12-02T05:19:15.459424+00:00,MFPC.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,12415614.0,470551789.54,,No action
+2026-12-02T05:19:15.459424+00:00,FAIT.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,163113.0,8064306.5,,No action
+2026-12-02T05:19:15.459424+00:00,EEII.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,4474592.0,9217659.26,,No action
+2026-12-02T05:19:15.459424+00:00,CIRA.CA,Education,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,535384.0,20505206.79,,No action
+2026-12-02T05:19:15.459424+00:00,ISMQ.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,3683870.0,25787090.0,,No action
+2026-12-02T05:19:15.459424+00:00,OFH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,38034766.0,27955553.55,,No action
+2026-12-02T05:19:15.459424+00:00,SWDY.CA,Industrial Goods & Cables,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,315931.0,36967086.98,,No action
+2026-12-02T05:19:15.459424+00:00,ALCN.CA,Transportation & Logistics,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1605030.0,51072054.11,,No action
+2026-12-02T05:19:15.459424+00:00,SCEM.CA,Building Materials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,388460.0,38383731.65,,No action
+2026-12-02T05:19:15.459424+00:00,BIOC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,367427.0,142602087.59,,No action
+2026-12-02T05:19:15.459424+00:00,ENGC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,288920.0,10900951.47,,No action
+2026-12-02T05:19:15.459424+00:00,GDWA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,31156772.0,17136224.97,,No action
+2026-12-02T05:19:15.459424+00:00,HELI.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,11507893.0,77448120.11,,No action
+2026-12-02T05:19:15.459424+00:00,MASR.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,6601606.0,44494822.93,,No action
+2026-12-02T05:19:15.459424+00:00,ORHD.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,14691332.0,159400957.8,,No action
+2026-12-02T05:19:15.459424+00:00,HRHO.CA,Non-bank Financial Services,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,5300126.0,139393309.76,,No action
+2026-12-02T05:19:15.459424+00:00,KABO.CA,Textiles,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1544043.0,11503120.06,,No action
+2026-12-02T05:19:15.459424+00:00,ATLC.CA,Non-bank Financial Services,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1922506.0,10381532.58,,No action
+2026-12-02T05:19:15.459424+00:00,SKPC.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,3671396.0,55438081.0,,No action
+2026-12-02T05:19:15.459424+00:00,EGTS.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2398358.0,31394506.59,,No action
+2026-12-02T05:19:15.459424+00:00,SDTI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,294543.0,24741612.0,,No action
+2026-12-02T05:19:15.459424+00:00,ASPI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,72958688.0,24222283.49,,No action
+2026-12-02T05:19:15.459424+00:00,MEPA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,8215905.0,11584425.78,,No action
+2026-12-02T05:19:15.459424+00:00,EGAL.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,80070.0,24156318.5,,No action
+2026-12-02T05:19:15.459424+00:00,ARCC.CA,Building Materials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,260728.0,17507885.6,,No action
+2026-12-02T05:19:15.459424+00:00,MCQE.CA,Building Materials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,182423.0,32702971.99,,No action
+2026-12-02T05:19:15.459424+00:00,CCRS.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,5902607.0,12100344.07,,No action
+2026-12-02T05:19:15.459424+00:00,COSG.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,9107355.0,12750296.78,,No action
+2026-12-02T05:19:15.459424+00:00,DTPP.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,321582.0,19044086.43,,No action
+2026-12-02T05:19:15.459424+00:00,INFI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,383750.0,52408740.31,,No action
+2026-12-02T05:19:15.459424+00:00,MCRO.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,70556500.0,92429010.96,,No action
+2026-12-02T05:19:15.459424+00:00,ZMID.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,19010771.0,126421628.96,,No action
+2026-12-02T05:19:15.459424+00:00,EXPA.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1922343.0,26893578.13,,No action
+2026-12-02T05:19:15.459424+00:00,RREI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,3432470.0,9576591.17,,No action
+2026-12-02T05:19:15.459424+00:00,PHTV.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,6722.0,2259196.96,,No action
+2026-12-02T05:19:15.459424+00:00,OCDI.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1277305.0,31345065.87,,No action
+2026-12-02T05:19:15.459424+00:00,ABUK.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,4690348.0,337705056.0,,No action
+2026-12-02T05:19:15.459424+00:00,MTIE.CA,Automotive & Distribution,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1907549.0,13009484.51,,No action
+2026-12-02T05:19:15.459424+00:00,MOIN.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,160689.0,5140441.07,,No action
+2026-12-02T05:19:15.459424+00:00,PRCL.CA,Building Materials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2167730.0,42444153.23,,No action
+2026-12-02T05:19:15.459424+00:00,SNFC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,449622.0,5040262.64,,No action
+2026-12-02T05:19:15.459424+00:00,PHAR.CA,Healthcare,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,373384.0,38794598.17,,No action
+2026-12-02T05:19:15.459424+00:00,MENA.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,692580.0,4626434.28,,No action
+2026-12-02T05:19:15.459424+00:00,EHDR.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,3803608.0,8291865.69,,No action
+2026-12-02T05:19:15.459424+00:00,ROTO.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,251905.0,8390955.9,,No action
+2026-12-02T05:19:15.459424+00:00,ATQA.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,7488404.0,71738909.75,,No action
+2026-12-02T05:19:15.459424+00:00,CANA.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,696713.0,22852185.87,,No action
+2026-12-02T05:19:15.459424+00:00,AMES.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,7111685.0,288023242.5,,No action
+2026-12-02T05:19:15.459424+00:00,IRON.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,418789.0,10231015.4,,No action
+2026-12-02T05:19:15.459424+00:00,ELEC.CA,Industrial Goods & Cables,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,9643807.0,15622967.39,,No action
+2026-12-02T05:19:15.459424+00:00,CERA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,19923879.0,21119310.6,,No action
+2026-12-02T05:19:15.459424+00:00,DSCW.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,8754835.0,12957155.97,,No action
+2026-12-02T05:19:15.459424+00:00,MAAL.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,3554504.0,22713280.09,,No action
+2026-12-02T05:19:15.459424+00:00,NCCW.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2267852.0,12178364.98,,No action
+2026-12-02T05:19:15.459424+00:00,UEGC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,12156273.0,17748159.04,,No action
+2026-12-02T05:19:15.459424+00:00,COMI.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,6420543.0,796147332.0,,No action
+2026-12-02T05:19:15.459424+00:00,ACGC.CA,Textiles,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,284182.0,3876242.58,,No action
+2026-12-02T05:19:15.459424+00:00,ISPH.CA,Healthcare,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,4264822.0,43373240.07,,No action
+2026-12-02T05:19:15.459424+00:00,EGCH.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2959042.0,30300589.4,,No action
+2026-12-02T05:19:15.459424+00:00,GBCO.CA,Automotive & Distribution,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1370850.0,30049032.1,,No action
+2026-12-02T05:19:15.459424+00:00,MPCO.CA,Agriculture & Food Production,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,22376231.0,43186124.66,,No action
+2026-12-02T05:19:15.459424+00:00,ORWE.CA,Textiles,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,661165.0,16238212.05,,No action
+2026-12-02T05:19:15.459424+00:00,RUBX.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1409447.0,18111394.49,,No action
+2026-12-02T05:19:15.459424+00:00,GGCC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,16508714.0,8964231.42,,No action
+2026-12-02T05:19:15.459424+00:00,TALM.CA,Education,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,243587.0,4930200.82,,No action
+2026-12-02T05:19:15.459424+00:00,MILS.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,49786.0,6919756.41,,No action
+2026-12-02T05:19:15.459424+00:00,ICID.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,147155.0,2619358.89,,No action
+2026-12-02T05:19:15.459424+00:00,CCAP.CA,Investment Holding,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,87382469.0,507692139.89,,No action
+2026-12-02T05:19:15.459424+00:00,NIPH.CA,Healthcare,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,297811.0,83390061.02,,No action
+2026-12-02T05:19:15.459424+00:00,RACC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,801397.0,6595496.94,,No action
+2026-12-02T05:19:15.459424+00:00,MOSC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,9083.0,2574122.14,,No action
+2026-12-02T05:19:15.459424+00:00,PHDC.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,16043760.0,179208800.42,,No action
+2026-12-02T05:19:15.459424+00:00,SPIN.CA,Textiles,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,155631.0,2438737.78,,No action
+2026-12-02T05:19:15.459424+00:00,EPCO.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,683476.0,5891563.04,,No action
+2026-12-02T05:19:15.459424+00:00,ACAMD.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,24220172.0,47229336.55,,No action
+2026-12-02T05:19:15.459424+00:00,DEIN.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,0.0,0.0,Latest volume is missing or zero.,Review manually
+2026-12-02T05:19:15.459424+00:00,CNFN.CA,Non-bank Financial Services,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1444434.0,5763291.67,,No action
+2026-12-02T05:19:15.459424+00:00,ADPC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2495863.0,7362795.97,,No action
+2026-12-02T05:19:15.459424+00:00,SMFR.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,7966.0,1714442.53,,No action
+2026-12-02T05:19:15.459424+00:00,SUGR.CA,"Food, Beverages & Tobacco",OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,89956.0,4507695.21,,No action
+2026-12-02T05:19:15.459424+00:00,KWIN.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,76816.0,5313362.58,,No action
+2026-12-02T05:19:15.459424+00:00,CEFM.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,10099.0,1273180.93,,No action
+2026-12-02T05:19:15.459424+00:00,NHPS.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,119289.0,7088152.16,,No action
+2026-12-02T05:19:15.459424+00:00,EGSA.CA,Telecommunications,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,0.0,0.0,Latest volume is missing or zero.,Review manually
+2026-12-02T05:19:15.459424+00:00,MIPH.CA,Healthcare,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1309.0,1039254.36,,No action
+2026-12-02T05:19:15.459424+00:00,EGAS.CA,Energy & Petrochemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,81249.0,4062450.0,,No action
+2026-12-02T05:19:15.459424+00:00,BINV.CA,Investment Holding,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,91808.0,4875922.94,,No action
+2026-12-02T05:19:15.459424+00:00,ARAB.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1680325.0,485613.93,,No action
+2026-12-02T05:19:15.459424+00:00,DOMT.CA,"Food, Beverages & Tobacco",OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,55207.0,1360300.45,,No action
+2026-12-02T05:19:15.459424+00:00,MOIL.CA,Energy & Petrochemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,52695.0,35674.51,,No action
+2026-12-02T05:19:15.459424+00:00,KZPC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1807170.0,19824655.38,,No action
+2026-12-02T05:19:15.459424+00:00,NINH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,332414.0,5125823.91,,No action
+2026-12-02T05:19:15.459424+00:00,BTFH.CA,Non-bank Financial Services,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,36851807.0,82179530.31,,No action
+2026-12-02T05:19:15.459424+00:00,POUL.CA,"Food, Beverages & Tobacco",OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,13525942.0,96575224.07,,No action
+2026-12-02T05:19:15.459424+00:00,NEDA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,85221.0,209643.66,,No action
+2026-12-02T05:19:15.459424+00:00,OIH.CA,Investment Holding,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,51679783.0,81654059.36,,No action
+2026-12-02T05:19:15.459424+00:00,FERC.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,48696.0,3165240.0,,No action
+2026-12-02T05:19:15.459424+00:00,EOSB.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,31464.0,50657.04,,No action
+2026-12-02T05:19:15.459424+00:00,AMER.CA,Real Estate,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,16394814.0,61152656.53,,No action
+2026-12-02T05:19:15.459424+00:00,RTVC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,0.0,0.0,Latest volume is missing or zero.,Review manually
+2026-12-02T05:19:15.459424+00:00,SIPC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,4716421.0,22638821.7,,No action
+2026-12-02T05:19:15.459424+00:00,OLFI.CA,"Food, Beverages & Tobacco",OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,94849.0,1939662.12,,No action
+2026-12-02T05:19:15.459424+00:00,RMDA.CA,Healthcare,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,3050336.0,15648224.03,,No action
+2026-12-02T05:19:15.459424+00:00,MFSC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,46433.0,1650693.11,,No action
+2026-12-02T05:19:15.459424+00:00,AMOC.CA,Energy & Petrochemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,5756644.0,69137295.76,,No action
+2026-12-02T05:19:15.459424+00:00,AALR.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,19214.0,4380792.0,,No action
+2026-12-02T05:19:15.459424+00:00,EFIC.CA,Basic Resources & Chemicals,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,38301.0,6008277.68,,No action
+2026-12-02T05:19:15.459424+00:00,SEIG.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,4913.0,1074817.03,,No action
+2026-12-02T05:19:15.459424+00:00,LUTS.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,59283816.0,38415912.88,,No action
+2026-12-02T05:19:15.459424+00:00,SVCE.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,4821162.0,42185167.5,,No action
+2026-12-02T05:19:15.459424+00:00,JUFO.CA,"Food, Beverages & Tobacco",OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,660719.0,14767069.9,,No action
+2026-12-02T05:19:15.459424+00:00,EGBE.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,254125.0,124267.12,,No action
+2026-12-02T05:19:15.459424+00:00,EBSC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,455781.0,697344.92,,No action
+2026-12-02T05:19:15.459424+00:00,ECAP.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,15171.0,433587.18,,No action
+2026-12-02T05:19:15.459424+00:00,ALUM.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,115801.0,2250013.47,,No action
+2026-12-02T05:19:15.459424+00:00,RAKT.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,7797.0,175198.58,,No action
+2026-12-02T05:19:15.459424+00:00,FAITA.CA,Banking & Financials,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,6314.0,6351.88,,No action
+2026-12-02T05:19:15.459424+00:00,EPPK.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,0.0,0.0,Latest volume is missing or zero.,Review manually
+2026-12-02T05:19:15.459424+00:00,SCFM.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,8451.0,1833782.54,,No action
+2026-12-02T05:19:15.459424+00:00,PRMH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1774660.0,3638052.92,,No action
+2026-12-02T05:19:15.459424+00:00,WKOL.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,9097.0,1522110.11,,No action
+2026-12-02T05:19:15.459424+00:00,CICH.CA,Non-bank Financial Services,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,135738.0,1383170.16,,No action
+2026-12-02T05:19:15.459424+00:00,NAHO.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,247383.0,29933.34,,No action
+2026-12-02T05:19:15.459424+00:00,TRTO.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,8163.0,489.78,,No action
+2026-12-02T05:19:15.459424+00:00,APSW.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,62431.0,462613.7,,No action
+2026-12-02T05:19:15.459424+00:00,OCPH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,4597.0,881980.42,,No action
+2026-12-02T05:19:15.459424+00:00,EALR.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2954.0,868800.9,,No action
+2026-12-02T05:19:15.459424+00:00,AXPH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1254.0,1648972.34,,No action
+2026-12-02T05:19:15.459424+00:00,WCDF.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,492.0,250378.8,,No action
+2026-12-02T05:19:15.459424+00:00,MHOT.CA,Tourism & Leisure,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,175662.0,2712221.21,,No action
+2026-12-02T05:19:15.459424+00:00,SPMD.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,12707252.0,4155271.3,,No action
+2026-12-02T05:19:15.459424+00:00,UEFM.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1600.0,759600.0,,No action
+2026-12-02T05:19:15.459424+00:00,AMIA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,290572.0,4628812.05,,No action
+2026-12-02T05:19:15.459424+00:00,GMCI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,147010.0,226395.39,,No action
+2026-12-02T05:19:15.459424+00:00,ORAS.CA,Industrial Goods & Construction,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,0.0,0.0,Latest volume is missing or zero.,Review manually
+2026-12-02T05:19:15.459424+00:00,ELNA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,514.0,21217.92,,No action
+2026-12-02T05:19:15.459424+00:00,CFGH.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,374.0,40.02,,No action
+2026-12-02T05:19:15.459424+00:00,EASB.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,567870.0,3208465.55,,No action
+2026-12-02T05:19:15.459424+00:00,IFAP.CA,Agriculture & Food Production,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,174474.0,2795073.56,,No action
+2026-12-02T05:19:15.459424+00:00,CPCI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,3126.0,1689071.63,,No action
+2026-12-02T05:19:15.459424+00:00,ADCI.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,6300.0,1509858.02,,No action
+2026-12-02T05:19:15.459424+00:00,GSSC.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,6618.0,1506653.9,,No action
+2026-12-02T05:19:15.459424+00:00,EDFM.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1356.0,477732.36,,No action
+2026-12-02T05:19:15.459424+00:00,ELWA.CA,General / Verified EGX Expansion,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,1169908.0,1321996.03,,No action
+2026-12-02T05:19:15.459424+00:00,SCTS.CA,Education,OK,Yahoo Finance,Yahoo Finance,,2026-11-29T22:00:00+00:00,FRESH,2360.0,1085812.39,,No action
+2026-12-02T05:19:15.459424+00:00,EKHO.CA,Energy & Petrochemicals,FAILED,Yahoo EKHO.CA / manual_market_data.csv,,,,MISSING,0.0,0.0,No usable market data returned. Check Yahoo symbol or add a manual fallback row.,Check Yahoo symbol or add manual_market_data.csv row
+2026-12-02T05:19:15.459424+00:00,ANFI.CA,General / Verified EGX Expansion,FAILED,Yahoo ANFI.CA / manual_market_data.csv,,,,MISSING,0.0,0.0,No usable market data returned. Check Yahoo symbol or add a manual fallback row.,Check Yahoo symbol or add manual_market_data.csv row
+2026-12-02T05:19:15.459424+00:00,ARVA.CA,General / Verified EGX Expansion,FAILED,Yahoo ARVA.CA / manual_market_data.csv,,,,MISSING,0.0,0.0,No usable market data returned. Check Yahoo symbol or add a manual fallback row.,Check Yahoo symbol or add manual_market_data.csv row
+2026-12-02T05:19:15.459424+00:00,GTWL.CA,General / Verified EGX Expansion,FAILED,Yahoo GTWL.CA / manual_market_data.csv,,,,MISSING,0.0,0.0,No usable market data returned. Check Yahoo symbol or add a manual fallback row.,Check Yahoo symbol or add manual_market_data.csv row

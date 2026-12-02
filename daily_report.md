@@ -1,16 +1,16 @@
 # Telegram-First EGX Scanner Report
 
-Scan phase: Open liquidity confirmation
-Generated UTC: 2026-12-02T02:09:22.313859+00:00
-Generated Cairo: 2026-12-02 04:09
-Run timing: target 09:15 Cairo | generated Cairo 2026-12-02 04:09 | cron 15 6 * * 0-4
-Trigger: scheduled cron=15 6 * * 0-4 mapped to open_confirm; Cairo now 2026-12-02 04:07
+Scan phase: Intraday liquidity update
+Generated UTC: 2026-12-02T05:19:17.533378+00:00
+Generated Cairo: 2026-12-02 07:19
+Run timing: target 11:00 Cairo | generated Cairo 2026-12-02 07:19 | cron 0 8 * * 0-4
+Trigger: scheduled cron=0 8 * * 0-4 mapped to intraday; Cairo now 2026-12-02 07:17
 
 ## Control Center
 - Action tickets: 0 prioritized signal(s)
 - BUY-ready candidates: 0
-- Data quality issues: 3
-- Tradeable price/liquidity tickers: 187/187
+- Data quality issues: 4
+- Tradeable price/liquidity tickers: 186/186
 - Top sector: Technology & Distribution
 
 ## Market Context
@@ -37,9 +37,9 @@ Trigger: scheduled cron=15 6 * * 0-4 mapped to open_confirm; Cairo now 2026-12-0
 
 ## Top Liquidity Spikes
 - EAST.CA: spike=14.81 liquidity=2437322169.18 outlook=BULLISH_WATCH score=82.81 buy_ready=False
-- ASCM.CA: spike=11.28 liquidity=130678075.0 outlook=BULLISH_WATCH score=72.24 buy_ready=False
+- ASCM.CA: spike=11.28 liquidity=130678075.0 outlook=BULLISH_WATCH score=72.34 buy_ready=False
 - ETEL.CA: spike=9.34 liquidity=4563987472.0 outlook=CONSTRUCTIVE score=67 buy_ready=False
-- AFDI.CA: spike=8.33 liquidity=42294650.0 outlook=BULLISH_WATCH score=84.24 buy_ready=False
+- AFDI.CA: spike=8.33 liquidity=42294650.0 outlook=BULLISH_WATCH score=84.34 buy_ready=False
 - HDBK.CA: spike=7.43 liquidity=379001627.64 outlook=BULLISH_WATCH score=89.07 buy_ready=False
 
 ## Sector Leaderboard
@@ -63,11 +63,11 @@ Trigger: scheduled cron=15 6 * * 0-4 mapped to open_confirm; Cairo now 2026-12-0
 ## Top 1-3 Day Outlook
 - RAYA.CA: BULLISH_WATCH score=99 liquidity=ACCUMULATION_SPIKE sector=LEADING risk=far above support; close to resistance
 - FWRY.CA: BULLISH_WATCH score=96 liquidity=ACCUMULATION_SPIKE sector=LEADING risk=No major short-term scanner risk flags.
-- ELKA.CA: BULLISH_WATCH score=94.24 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=sector is not leading
-- ETRS.CA: BULLISH_WATCH score=94.24 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=sector is not leading
+- ELKA.CA: BULLISH_WATCH score=94.34 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=sector is not leading
+- ETRS.CA: BULLISH_WATCH score=94.34 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=sector is not leading
 - ADIB.CA: BULLISH_WATCH score=94.07 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=No major short-term scanner risk flags.
 - CIEB.CA: BULLISH_WATCH score=94.07 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=No major short-term scanner risk flags.
-- DAPH.CA: BULLISH_WATCH score=92.24 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=far above support; sector is not leading
+- DAPH.CA: BULLISH_WATCH score=92.34 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=far above support; sector is not leading
 - LCSW.CA: BULLISH_WATCH score=91.41 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=far above support
 - EFIH.CA: BULLISH_WATCH score=90 liquidity=TRADEABLE sector=LEADING risk=liquidity is cooling
 - HDBK.CA: BULLISH_WATCH score=89.07 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=No major short-term scanner risk flags.
@@ -79,6 +79,7 @@ Trigger: scheduled cron=15 6 * * 0-4 mapped to open_confirm; Cairo now 2026-12-0
 - EKHO.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - ANFI.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - ARVA.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
+- GTWL.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 
 ## Ranked Scanner Results
 - AALR.CA: score=10.78 buy_ready=False sector_rank=11 price=228.0 support=201.06 resistance=269.99 source=Yahoo Finance as_of=2026-11-29T22:00:00+00:00 freshness=FRESH RSI=40.13 liquidity=4380792.0 spike=0.25
@@ -172,7 +173,6 @@ Trigger: scheduled cron=15 6 * * 0-4 mapped to open_confirm; Cairo now 2026-12-0
 - GMCI.CA: score=5.63 buy_ready=False sector_rank=11 price=1.54 support=1.36 resistance=1.75 source=Yahoo Finance as_of=2026-11-29T22:00:00+00:00 freshness=FRESH RSI=48.84 liquidity=226395.39 spike=0.58
 - GRCA.CA: score=22.4 buy_ready=False sector_rank=11 price=33.61 support=24.18 resistance=37.32 source=Yahoo Finance as_of=2026-11-29T22:00:00+00:00 freshness=FRESH RSI=54.03 liquidity=11416073.64 spike=0.71
 - GSSC.CA: score=1.91 buy_ready=False sector_rank=11 price=227.66 support=223.0 resistance=296.0 source=Yahoo Finance as_of=2026-11-29T22:00:00+00:00 freshness=FRESH RSI=23.96 liquidity=1506653.9 spike=0.59
-- GTWL.CA: score=11.4 buy_ready=False sector_rank=11 price=120.84 support=115.25 resistance=158.99 source=Yahoo Finance as_of=2026-11-29T22:00:00+00:00 freshness=FRESH RSI=34.99 liquidity=107185439.27 spike=0.42
 - HDBK.CA: score=25.4 buy_ready=False sector_rank=7 price=104.94 support=92.9 resistance=111.2 source=Yahoo Finance as_of=2026-11-29T22:00:00+00:00 freshness=FRESH RSI=58.94 liquidity=379001627.64 spike=7.43
 - HELI.CA: score=20.92 buy_ready=False sector_rank=4 price=6.73 support=5.93 resistance=7.2 source=Yahoo Finance as_of=2026-11-29T22:00:00+00:00 freshness=FRESH RSI=45.16 liquidity=77448120.11 spike=1.26
 - HRHO.CA: score=20.42 buy_ready=False sector_rank=8 price=26.3 support=21.87 resistance=27.36 source=Yahoo Finance as_of=2026-11-29T22:00:00+00:00 freshness=FRESH RSI=66.67 liquidity=139393309.76 spike=1.01
