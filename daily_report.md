@@ -1,10 +1,10 @@
 # Telegram-First EGX Scanner Report
 
-Scan phase: Evening tomorrow plan
-Generated UTC: 2026-12-02T14:00:10.858309+00:00
-Generated Cairo: 2026-12-02 16:00
-Run timing: target 19:30 Cairo | generated Cairo 2026-12-02 16:00 | cron 30 16 * * 0-4
-Trigger: scheduled cron=30 16 * * 0-4 mapped to evening_plan; Cairo now 2026-12-02 15:59
+Scan phase: Pre-market risk check
+Generated UTC: 2026-12-03T05:34:24.031927+00:00
+Generated Cairo: 2026-12-03 07:34
+Run timing: target 08:45 Cairo | generated Cairo 2026-12-03 07:34 | cron 45 5 * * 0-4
+Trigger: scheduled cron=45 5 * * 0-4 mapped to pre_market; Cairo now 2026-12-03 07:33
 
 ## Control Center
 - Action tickets: 0 prioritized signal(s)
