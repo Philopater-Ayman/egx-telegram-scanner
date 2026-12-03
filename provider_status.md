@@ -1,53 +1,52 @@
 # Provider Status
 
-Generated UTC: 2026-12-03T07:02:08.766858+00:00
-Generated Cairo: 2026-12-03 09:02
-- Scan phase: Open liquidity confirmation
-- Run timing: target 09:15 Cairo | generated Cairo 2026-12-03 09:02 | cron 15 6 * * 0-4
-- Trigger: scheduled cron=15 6 * * 0-4 mapped to open_confirm; Cairo now 2026-12-03 09:01
+Generated UTC: 2026-12-03T09:44:12.348502+00:00
+Generated Cairo: 2026-12-03 11:44
+- Scan phase: Intraday liquidity update
+- Run timing: target 11:00 Cairo | generated Cairo 2026-12-03 11:44 | cron 0 8 * * 0-4
+- Trigger: scheduled cron=0 8 * * 0-4 mapped to intraday; Cairo now 2026-12-03 11:43
 
 - Macro source: Market context unavailable
 - Macro freshness: MISSING
 - Macro trend: Unavailable
 - Market regime: EGX30 BULLISH / EGX70 BEARISH / sector breadth 38.1% / risk mode SELECTIVE_SWING_TRADES_ONLY
-- Market data: 186/186 tickers have tradeable current/delayed price data
-- Mubasher delayed current rows used: 0/186
-- Current/Yahoo technical mismatches blocked: 0/186
-- DirectFN public table health only, not trusted for action tickets: 126 rows | as_of=2026-12-03T07:01:08.525654+00:00 | error=none
-- Data quality issues: 4
+- Market data: 187/187 tickers have tradeable current/delayed price data
+- Mubasher delayed current rows used: 0/187
+- Current/Yahoo technical mismatches blocked: 0/187
+- DirectFN public table health only, not trusted for action tickets: 230 rows | as_of=2026-12-03T09:43:21.914062+00:00 | error=none
+- Data quality issues: 3
 - Evidence sources found: 0
 - AI narrative: OpenRouter ERROR (openai/gpt-oss-120b:free)
 - Telegram sent on latest run: True
-- Latest ticket id(s): 20261203T070208Z_HOLD_NONE
+- Latest ticket id(s): 20261203T094412Z_HOLD_NONE
 - Latest history write(s): /home/runner/work/egx-telegram-scanner/egx-telegram-scanner/trade_history.csv
 
 ## Warnings
 - EKHO.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
-- CSAG.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - ANFI.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - ARVA.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
-- Mubasher stock-page evidence failed for RAYA.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/RAYA
-- No Yahoo or Mubasher evidence found for RAYA.CA.
-- Evidence rejected for RAYA.CA: source text did not clearly match RAYA.CA / Raya Holding.
-- Gemini batch evidence failed: Gemini evidence quota/rate limit reached; local fallback evidence used.
-- Mubasher stock-page evidence failed for ASCM.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/ASCM
-- No Yahoo or Mubasher evidence found for ASCM.CA.
-- Evidence rejected for ASCM.CA: source text did not clearly match ASCM.CA / ASEC Company for Mining ASCOM, S.A.E.
-- Mubasher stock-page evidence failed for SDTI.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/SDTI
-- No Yahoo or Mubasher evidence found for SDTI.CA.
-- Evidence rejected for SDTI.CA: source text did not clearly match SDTI.CA / SHARM DREAMS Co. for Touristic Investment S.A.E.
-- Mubasher stock-page evidence failed for CIEB.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/CIEB
-- No Yahoo or Mubasher evidence found for CIEB.CA.
-- Evidence rejected for CIEB.CA: source text did not clearly match CIEB.CA / Credit Agricole Egypt.
-- Mubasher stock-page evidence failed for KABO.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/KABO
-- No Yahoo or Mubasher evidence found for KABO.CA.
-- Evidence rejected for KABO.CA: source text did not clearly match KABO.CA / El Nasr Clothing and Textiles.
 - Mubasher stock-page evidence failed for SCTS.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/SCTS
 - No Yahoo or Mubasher evidence found for SCTS.CA.
 - Evidence rejected for SCTS.CA: source text did not clearly match SCTS.CA / Suez Canal Company for Technology Settling.
-- Mubasher stock-page evidence failed for AFDI.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/AFDI
-- No Yahoo or Mubasher evidence found for AFDI.CA.
-- Evidence rejected for AFDI.CA: source text did not clearly match AFDI.CA / Al Ahly for Development & Investment.
-- Mubasher stock-page evidence failed for TMGH.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/TMGH
-- No Yahoo or Mubasher evidence found for TMGH.CA.
-- Evidence rejected for TMGH.CA: source text did not clearly match TMGH.CA / Talaat Moustafa Group Holding.
+- Gemini batch evidence failed: Gemini evidence quota/rate limit reached; local fallback evidence used.
+- Mubasher stock-page evidence failed for KABO.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/KABO
+- No Yahoo or Mubasher evidence found for KABO.CA.
+- Evidence rejected for KABO.CA: source text did not clearly match KABO.CA / El Nasr Clothing and Textiles.
+- Mubasher stock-page evidence failed for RAYA.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/RAYA
+- No Yahoo or Mubasher evidence found for RAYA.CA.
+- Evidence rejected for RAYA.CA: source text did not clearly match RAYA.CA / Raya Holding.
+- Mubasher stock-page evidence failed for SMFR.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/SMFR
+- No Yahoo or Mubasher evidence found for SMFR.CA.
+- Evidence rejected for SMFR.CA: source text did not clearly match SMFR.CA / Samad Misr EGYFERT.S.A.E.
+- Mubasher stock-page evidence failed for COPR.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/COPR
+- No Yahoo or Mubasher evidence found for COPR.CA.
+- Evidence rejected for COPR.CA: source text did not clearly match COPR.CA / Copper for Commercial Investment & Real Estate Development.
+- Mubasher stock-page evidence failed for OCDI.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/OCDI
+- No Yahoo or Mubasher evidence found for OCDI.CA.
+- Evidence rejected for OCDI.CA: source text did not clearly match OCDI.CA / Sixth of October Development and Investment.
+- Mubasher stock-page evidence failed for MFPC.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/MFPC
+- No Yahoo or Mubasher evidence found for MFPC.CA.
+- Evidence rejected for MFPC.CA: source text did not clearly match MFPC.CA / Misr Fertilizers Production.
+- Mubasher stock-page evidence failed for ASCM.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/ASCM
+- No Yahoo or Mubasher evidence found for ASCM.CA.
+- Evidence rejected for ASCM.CA: source text did not clearly match ASCM.CA / ASEC Company for Mining ASCOM, S.A.E.
