@@ -1,10 +1,10 @@
 # Provider Status
 
-Generated UTC: 2026-12-06T14:41:48.428994+00:00
-Generated Cairo: 2026-12-06 16:41
-- Scan phase: Pre-market risk check
-- Run timing: target 08:45 Cairo | generated Cairo 2026-12-06 16:41 | cron 45 5 * * 0-4
-- Trigger: scheduled cron=45 5 * * 0-4 mapped to pre_market; Cairo now 2026-12-06 16:40
+Generated UTC: 2026-12-06T15:35:25.851488+00:00
+Generated Cairo: 2026-12-06 17:35
+- Scan phase: Open liquidity confirmation
+- Run timing: target 09:15 Cairo | generated Cairo 2026-12-06 17:35 | cron 15 6 * * 0-4
+- Trigger: scheduled cron=15 6 * * 0-4 mapped to open_confirm; Cairo now 2026-12-06 17:33
 
 - Macro source: Market context unavailable
 - Macro freshness: MISSING
@@ -13,12 +13,12 @@ Generated Cairo: 2026-12-06 16:41
 - Market data: 186/186 tickers have tradeable current/delayed price data
 - Mubasher delayed current rows used: 0/186
 - Current/Yahoo technical mismatches blocked: 0/186
-- DirectFN public table health only, not trusted for action tickets: 259 rows | as_of=2026-12-06T14:40:35.456926+00:00 | error=none
+- DirectFN public table health only, not trusted for action tickets: 259 rows | as_of=2026-12-06T15:33:47.513003+00:00 | error=none
 - Data quality issues: 4
 - Evidence sources found: 0
 - AI narrative: OpenRouter ERROR (openai/gpt-oss-120b:free)
-- Telegram sent on latest run: True
-- Latest ticket id(s): 20261206T144148Z_HOLD_NONE
+- Telegram sent on latest run: False
+- Latest ticket id(s): 20261206T153525Z_HOLD_NONE
 - Latest history write(s): /home/runner/work/egx-telegram-scanner/egx-telegram-scanner/trade_history.csv
 
 ## Warnings
