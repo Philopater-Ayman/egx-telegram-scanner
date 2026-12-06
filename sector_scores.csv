@@ -1,22 +1,22 @@
 Sector,Ticker_Count,Median_5D_Return_%,Median_20D_Return_%,Above_MA20_%,Above_MA50_%,Median_Liquidity_Spike,Top_Liquidity_Stocks,Sector_Score,Sector_Rank
-Technology & Distribution,1,13.37,25.58,100.0,100.0,1.09,RAYA.CA,18.1,1
-Tourism & Leisure,1,7.59,6.95,100.0,100.0,0.5,MHOT.CA,11.18,2
-Education,3,4.59,7.44,66.67,100.0,0.93,"SCTS.CA, CIRA.CA, TALM.CA",9.72,3
-Real Estate,13,8.42,7.27,69.23,46.15,0.85,"TMGH.CA, PHDC.CA, AMER.CA, ARAB.CA, ZMID.CA",9.56,4
-Energy & Petrochemicals,3,3.32,9.6,66.67,33.33,1.64,"AMOC.CA, EGAS.CA, MOIL.CA",8.71,5
-Transportation & Logistics,2,2.83,7.4,50.0,50.0,1.76,"CSAG.CA, ALCN.CA",8.25,6
-Fintech & Payments,2,-0.43,6.27,50.0,100.0,1.15,"FWRY.CA, EFIH.CA",7.31,7
-Textiles,4,1.35,6.47,50.0,75.0,1.14,"KABO.CA, ORWE.CA, ACGC.CA, SPIN.CA",7.3,8
-Building Materials,6,2.23,9.32,33.33,66.67,0.98,"SCEM.CA, MCQE.CA, LCSW.CA, ARCC.CA, MBSC.CA",7.22,9
-Basic Resources & Chemicals,10,3.38,5.49,50.0,10.0,1.96,"MFPC.CA, ABUK.CA, SKPC.CA, EGCH.CA, ATQA.CA",7.19,10
-Industrial Goods & Cables,2,3.71,6.88,50.0,50.0,0.66,"SWDY.CA, ELEC.CA",6.85,11
-Banking & Financials,10,0.55,4.28,60.0,60.0,0.65,"COMI.CA, HDBK.CA, ADIB.CA, SAUD.CA, EXPA.CA",5.65,12
-General / Verified EGX Expansion,102,2.26,5.8,38.24,31.37,0.55,"GTWL.CA, AMES.CA, AJWA.CA, COPR.CA, BIOC.CA",4.98,13
-Non-bank Financial Services,5,0.84,6.49,40.0,40.0,0.46,"BTFH.CA, HRHO.CA, ATLC.CA, CNFN.CA, CICH.CA",4.72,14
-"Food, Beverages & Tobacco",7,0.34,5.37,14.29,42.86,0.7,"EAST.CA, EFID.CA, POUL.CA, JUFO.CA, SUGR.CA",3.97,15
-Agriculture & Food Production,2,2.12,5.88,0.0,0.0,0.75,"MPCO.CA, IFAP.CA",3.15,16
-Healthcare,6,0.82,3.43,16.67,16.67,0.32,"NIPH.CA, ISPH.CA, RMDA.CA, PHAR.CA, CLHO.CA",2.49,17
-Telecommunications,2,-2.85,5.12,0.0,50.0,0.62,"ETEL.CA, EGSA.CA",2.32,18
-Automotive & Distribution,2,0.87,2.09,0.0,0.0,0.71,"GBCO.CA, MTIE.CA",1.83,19
-Investment Holding,3,1.92,1.06,0.0,0.0,0.38,"CCAP.CA, OIH.CA, BINV.CA",1.55,20
+Technology & Distribution,1,8.91,21.1,100.0,100.0,0.98,RAYA.CA,15.25,1
+Tourism & Leisure,1,5.56,-0.75,100.0,100.0,1.52,MHOT.CA,10.35,2
+Real Estate,13,7.14,3.89,76.92,38.46,0.68,"TMGH.CA, AMER.CA, ZMID.CA, ORHD.CA, HELI.CA",8.12,3
+Education,3,3.49,5.21,66.67,66.67,0.31,"SCTS.CA, CIRA.CA, TALM.CA",6.9,4
+Fintech & Payments,2,0.8,2.97,50.0,100.0,0.74,"FWRY.CA, EFIH.CA",6.52,5
+Transportation & Logistics,2,2.0,5.92,50.0,50.0,0.58,"CSAG.CA, ALCN.CA",5.86,6
+Building Materials,6,1.75,6.01,16.67,83.33,0.44,"SCEM.CA, MBSC.CA, ARCC.CA, LCSW.CA, MCQE.CA",5.56,7
+Energy & Petrochemicals,3,2.02,4.9,33.33,33.33,0.84,"AMOC.CA, EGAS.CA, MOIL.CA",5.05,8
+Basic Resources & Chemicals,10,4.02,0.19,50.0,10.0,1.03,"MFPC.CA, ABUK.CA, ATQA.CA, SKPC.CA, EGAL.CA",5.0,9
+"Food, Beverages & Tobacco",7,1.32,3.49,42.86,57.14,0.46,"EAST.CA, POUL.CA, EFID.CA, JUFO.CA, OLFI.CA",4.92,10
+Agriculture & Food Production,2,3.25,3.17,50.0,0.0,0.99,"MPCO.CA, IFAP.CA",4.91,11
+Banking & Financials,10,1.0,3.5,30.0,50.0,0.64,"COMI.CA, HDBK.CA, CANA.CA, ADIB.CA, CIEB.CA",4.46,12
+Textiles,4,0.79,4.29,25.0,50.0,0.45,"KABO.CA, ORWE.CA, ACGC.CA, SPIN.CA",4.09,13
+Non-bank Financial Services,5,-0.38,4.4,40.0,40.0,0.38,"HRHO.CA, BTFH.CA, ATLC.CA, CNFN.CA, CICH.CA",3.7,14
+General / Verified EGX Expansion,101,1.15,1.83,28.71,27.72,0.47,"COPR.CA, ACAMD.CA, MPCI.CA, AMES.CA, LUTS.CA",3.22,15
+Industrial Goods & Cables,2,1.64,1.46,0.0,50.0,0.48,"SWDY.CA, ELEC.CA",3.17,16
+Healthcare,6,0.29,-1.35,33.33,16.67,0.3,"NIPH.CA, ISPH.CA, PHAR.CA, RMDA.CA, CLHO.CA",1.8,17
+Telecommunications,2,-2.35,2.27,0.0,50.0,0.18,"ETEL.CA, EGSA.CA",1.29,18
+Automotive & Distribution,2,1.1,-1.64,0.0,0.0,0.32,"GBCO.CA, MTIE.CA",0.59,19
+Investment Holding,3,-0.04,-5.51,33.33,0.0,0.18,"CCAP.CA, OIH.CA, BINV.CA",0.15,20
 Industrial Goods & Construction,1,0.0,0.0,0.0,0.0,0.0,ORAS.CA,0.0,21

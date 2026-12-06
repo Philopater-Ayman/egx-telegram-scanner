@@ -1,6 +1,5 @@
 Ticker,Company Name,Sector,AI Status,Watchlist Tier,Signal Status
-SCTS.CA,Suez Canal Company for Technology Settling,Education,Active Tracking,WATCH,BUY_READY
-KABO.CA,El Nasr Clothing and Textiles,Textiles,Active Tracking,WATCH,BUY_READY
-RAYA.CA,Raya Holding,Technology & Distribution,Active Tracking,WATCH,BUY_READY
-SMFR.CA,Samad Misr EGYFERT.S.A.E,General / Verified EGX Expansion,Active Tracking,WATCH,BUY_READY
+ASCM.CA,"ASEC Company for Mining ASCOM, S.A.E",General / Verified EGX Expansion,Active Tracking,WATCH,BUY_READY
 COPR.CA,Copper for Commercial Investment & Real Estate Development,General / Verified EGX Expansion,Active Tracking,WATCH,BUY_READY
+RAYA.CA,Raya Holding,Technology & Distribution,Active Tracking,WATCH,BUY_READY
+TMGH.CA,Talaat Moustafa Group Holding,Real Estate,Active Tracking,WATCH,BUY_READY
