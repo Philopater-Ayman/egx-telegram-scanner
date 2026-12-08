@@ -1,16 +1,16 @@
 # Telegram-First EGX Scanner Report
 
-Scan phase: Evening tomorrow plan
-Generated UTC: 2026-12-08T05:18:02.677439+00:00
-Generated Cairo: 2026-12-08 07:18
-Run timing: target 19:30 Cairo | generated Cairo 2026-12-08 07:18 | cron 30 16 * * 0-4
-Trigger: scheduled cron=30 16 * * 0-4 mapped to evening_plan; Cairo now 2026-12-08 07:16
+Scan phase: Pre-market risk check
+Generated UTC: 2026-12-08T17:11:14.560797+00:00
+Generated Cairo: 2026-12-08 19:11
+Run timing: target 08:45 Cairo | generated Cairo 2026-12-08 19:11 | cron 45 5 * * 0-4
+Trigger: scheduled cron=45 5 * * 0-4 mapped to pre_market; Cairo now 2026-12-08 19:08
 
 ## Control Center
 - Action tickets: 0 prioritized signal(s)
 - BUY-ready candidates: 0
-- Data quality issues: 4
-- Tradeable price/liquidity tickers: 186/186
+- Data quality issues: 3
+- Tradeable price/liquidity tickers: 187/187
 - Top sector: Technology & Distribution
 
 ## Market Context
@@ -18,17 +18,17 @@ Trigger: scheduled cron=30 16 * * 0-4 mapped to evening_plan; Cairo now 2026-12-
 - Source: Market context unavailable
 - As of: None
 - Freshness: MISSING
-- EGX30 regime: BEARISH / above MA20 40.0% / above MA50 45.0%
-- EGX70 regime: BEARISH / above MA20 27.5% / above MA50 30.0%
-- Sector breadth: 19.05%
+- EGX30 regime: MIXED / above MA20 45.0% / above MA50 55.0%
+- EGX70 regime: BEARISH / above MA20 37.5% / above MA50 37.5%
+- Sector breadth: 9.52%
 - Risk mode: DEFENSIVE_NO_NEW_BUY
 
 ## Top Liquidity
-- EAST.CA: liquidity=816696143.27 spike=2.52 score=20.47
-- FWRY.CA: liquidity=283876008.13 spike=2.72 score=29.84
-- MPCO.CA: liquidity=241482441.7 spike=2.42 score=27.24
-- CCAP.CA: liquidity=213242470.56 spike=0.67 score=11.63
-- ABUK.CA: liquidity=211041262.46 spike=1.18 score=9.41
+- EAST.CA: liquidity=967354375.0 spike=2.6 score=20.33
+- TMGH.CA: liquidity=389713507.96 spike=1.4 score=23.07
+- ETEL.CA: liquidity=314386330.47 spike=0.61 score=9.69
+- HRHO.CA: liquidity=314316002.32 spike=1.96 score=20.86
+- GTWL.CA: liquidity=310397353.44 spike=1.41 score=9.17
 
 ## AI Narrative
 - Provider: OpenRouter ERROR
@@ -36,21 +36,21 @@ Trigger: scheduled cron=30 16 * * 0-4 mapped to evening_plan; Cairo now 2026-12-
 - Summary: OpenRouter narrative failed; local scanner summary used.
 
 ## Top Liquidity Spikes
-- CICH.CA: spike=8.26 liquidity=22459070.0 outlook=WEAK_OR_RISKY score=23.72 buy_ready=False
-- ASPI.CA: spike=5.69 liquidity=171316602.58 outlook=BULLISH_WATCH score=78.83 buy_ready=False
-- SUGR.CA: spike=4.49 liquidity=107917302.62 outlook=BULLISH_WATCH score=87.57 buy_ready=False
-- FWRY.CA: spike=2.72 liquidity=283876008.13 outlook=BULLISH_WATCH score=93.55 buy_ready=False
-- EAST.CA: spike=2.52 liquidity=816696143.27 outlook=NEUTRAL score=46.57 buy_ready=False
+- IFAP.CA: spike=5.79 liquidity=35040948.54 outlook=CONSTRUCTIVE score=68 buy_ready=False
+- SMFR.CA: spike=4.32 liquidity=40449007.19 outlook=BULLISH_WATCH score=82.88 buy_ready=False
+- MICH.CA: spike=3.62 liquidity=42338177.33 outlook=CONSTRUCTIVE score=64.88 buy_ready=False
+- ACGC.CA: spike=3.14 liquidity=31160938.03 outlook=BULLISH_WATCH score=85.14 buy_ready=False
+- EAST.CA: spike=2.6 liquidity=967354375.0 outlook=CONSTRUCTIVE score=67.82 buy_ready=False
 
 ## Sector Leaderboard
-- #1 Technology & Distribution: score=13.44 5d=6.61% 20d=18.04% aboveMA50=100.0%
-- #2 Fintech & Payments: score=7.55 5d=1.76% 20d=3.65% aboveMA50=50.0%
-- #3 Agriculture & Food Production: score=5.99 5d=3.29% 20d=-1.82% aboveMA50=50.0%
-- #4 Education: score=5.36 5d=2.66% 20d=-1.61% aboveMA50=66.67%
-- #5 Real Estate: score=4.43 5d=1.1% 20d=0.86% aboveMA50=38.46%
-- #6 Banking & Financials: score=4.24 5d=1.22% 20d=1.98% aboveMA50=40.0%
-- #7 Textiles: score=3.84 5d=-1.58% 20d=3.7% aboveMA50=50.0%
-- #8 Food, Beverages & Tobacco: score=3.57 5d=-0.36% 20d=2.35% aboveMA50=57.14%
+- #1 Technology & Distribution: score=11.57 5d=-1.08% 20d=15.29% aboveMA50=100.0%
+- #2 Agriculture & Food Production: score=10.73 5d=5.23% 20d=1.26% aboveMA50=50.0%
+- #3 Textiles: score=6.14 5d=-0.62% 20d=5.6% aboveMA50=75.0%
+- #4 Real Estate: score=5.68 5d=1.98% 20d=2.44% aboveMA50=46.15%
+- #5 Banking & Financials: score=5.05 5d=-0.3% 20d=2.29% aboveMA50=60.0%
+- #6 Fintech & Payments: score=4.89 5d=-1.01% 20d=3.98% aboveMA50=50.0%
+- #7 Tourism & Leisure: score=4.81 5d=1.55% 20d=-1.57% aboveMA50=100.0%
+- #8 Education: score=3.88 5d=1.28% 20d=-1.09% aboveMA50=33.33%
 
 ## Today's Prioritized Action Tickets
 - HOLD: Local scanner HOLD: EGX30/EGX70 regime and sector breadth are defensive, so no new BUY is allowed.
@@ -61,16 +61,16 @@ Trigger: scheduled cron=30 16 * * 0-4 mapped to evening_plan; Cairo now 2026-12-
 - Choose position size yourself. This system no longer tracks account balances or holdings in the daily flow.
 
 ## Top 1-3 Day Outlook
-- MPCO.CA: BULLISH_WATCH score=100 liquidity=ACCUMULATION_SPIKE sector=LEADING risk=No major short-term scanner risk flags.
-- FWRY.CA: BULLISH_WATCH score=93.55 liquidity=ACCUMULATION_SPIKE sector=LEADING risk=momentum is extended; close to resistance
-- SCEM.CA: BULLISH_WATCH score=90.77 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=sector is not leading
-- SDTI.CA: BULLISH_WATCH score=89.83 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=sector is not leading
-- SUGR.CA: BULLISH_WATCH score=87.57 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=sector is not leading
-- ICID.CA: BULLISH_WATCH score=83.83 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=sector is not leading
-- FAIT.CA: BULLISH_WATCH score=80.24 liquidity=TRADEABLE sector=IMPROVING risk=liquidity is cooling
-- ARAB.CA: BULLISH_WATCH score=79.43 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=below MA20
-- OCDI.CA: BULLISH_WATCH score=79.43 liquidity=TRADEABLE sector=IMPROVING risk=No major short-term scanner risk flags.
-- MENA.CA: BULLISH_WATCH score=79.43 liquidity=TRADEABLE sector=IMPROVING risk=No major short-term scanner risk flags.
+- RAYA.CA: BULLISH_WATCH score=100 liquidity=ACCUMULATION_SPIKE sector=LEADING risk=No major short-term scanner risk flags.
+- MPCO.CA: BULLISH_WATCH score=87 liquidity=TRADEABLE sector=LEADING risk=momentum is extended
+- SPIN.CA: BULLISH_WATCH score=86.14 liquidity=TRADEABLE sector=LEADING risk=liquidity is cooling
+- ACGC.CA: BULLISH_WATCH score=85.14 liquidity=ACCUMULATION_SPIKE sector=LEADING risk=below MA20
+- SMFR.CA: BULLISH_WATCH score=82.88 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=momentum is extended; sector is not leading
+- SNFC.CA: BULLISH_WATCH score=82.88 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=momentum is extended; sector is not leading
+- MPRC.CA: BULLISH_WATCH score=82.88 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=sector is not leading
+- ADIB.CA: BULLISH_WATCH score=81.05 liquidity=TRADEABLE sector=IMPROVING risk=liquidity is cooling
+- SUGR.CA: BULLISH_WATCH score=78.82 liquidity=ACCUMULATION_SPIKE sector=IMPROVING risk=momentum is extended; sector is not leading
+- KABO.CA: BULLISH_WATCH score=78.14 liquidity=TRADEABLE sector=LEADING risk=liquidity is cooling; momentum is extended
 
 ## BUY-Ready Candidates
 - No BUY-ready candidates. Review block reasons and institution-flow status.
@@ -79,236 +79,236 @@ Trigger: scheduled cron=30 16 * * 0-4 mapped to evening_plan; Cairo now 2026-12-
 - EKHO.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - ANFI.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - ARVA.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
-- GTWL.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 
 ## Ranked Scanner Results
-- AALR.CA: score=9.54 buy_ready=False sector_rank=12 price=222.42 support=201.06 resistance=269.99 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=39.21 liquidity=3805606.17 spike=0.39
-- ABUK.CA: score=9.41 buy_ready=False sector_rank=11 price=72.45 support=68.05 resistance=84.6 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=31.82 liquidity=211041262.46 spike=1.18
-- ACAMD.CA: score=9.41 buy_ready=False sector_rank=12 price=1.84 support=1.82 resistance=2.1 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=34.48 liquidity=100295179.98 spike=1.34
-- ACGC.CA: score=9.11 buy_ready=False sector_rank=7 price=13.5 support=12.74 resistance=14.2 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=48.61 liquidity=3569224.5 spike=0.42
-- ADCI.CA: score=1.64 buy_ready=False sector_rank=12 price=230.65 support=217.26 resistance=266.29 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=19.26 liquidity=1909781.95 spike=0.92
-- ADIB.CA: score=17.7 buy_ready=False sector_rank=6 price=47.08 support=44.5 resistance=50.44 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=39.37 liquidity=23324751.15 spike=0.39
-- ADPC.CA: score=10.69 buy_ready=False sector_rank=12 price=2.95 support=2.71 resistance=3.25 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=48.72 liquidity=4962917.83 spike=0.72
-- AFDI.CA: score=20.01 buy_ready=False sector_rank=12 price=51.02 support=40.0 resistance=54.9 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=69.08 liquidity=10352315.23 spike=1.14
-- AFMC.CA: score=7.78 buy_ready=False sector_rank=12 price=130.18 support=125.01 resistance=166.23 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=34.33 liquidity=8047076.25 spike=0.33
-- AJWA.CA: score=19.73 buy_ready=False sector_rank=12 price=318.0 support=206.4 resistance=327.7 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=73.74 liquidity=20677950.0 spike=0.28
-- ALCN.CA: score=8.61 buy_ready=False sector_rank=9 price=31.13 support=30.35 resistance=33.89 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=37.09 liquidity=3200226.17 spike=0.31
-- ALUM.CA: score=8.2 buy_ready=False sector_rank=12 price=19.88 support=17.93 resistance=22.5 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=45.13 liquidity=463064.82 spike=0.13
-- AMER.CA: score=17.77 buy_ready=False sector_rank=5 price=4.03 support=3.37 resistance=4.74 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=44.93 liquidity=71614598.86 spike=0.73
-- AMES.CA: score=8.73 buy_ready=False sector_rank=12 price=35.37 support=34.51 resistance=54.49 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=22.93 liquidity=109990156.42 spike=0.41
-- AMIA.CA: score=9.73 buy_ready=False sector_rank=12 price=15.59 support=14.5 resistance=18.43 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=32.17 liquidity=10528737.78 spike=0.93
-- AMOC.CA: score=9.58 buy_ready=False sector_rank=15 price=11.8 support=11.54 resistance=13.77 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=20.9 liquidity=46921272.96 spike=0.46
-- APSW.CA: score=1.04 buy_ready=False sector_rank=12 price=7.34 support=7.21 resistance=8.07 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=17.24 liquidity=306026.63 spike=0.89
-- ARAB.CA: score=23.01 buy_ready=False sector_rank=5 price=0.26 support=0.24 resistance=0.29 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=56.82 liquidity=162274721.05 spike=2.12
-- ARCC.CA: score=20.11 buy_ready=False sector_rank=10 price=67.16 support=64.35 resistance=74.2 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=40.32 liquidity=20638806.41 spike=0.91
-- AREH.CA: score=17.73 buy_ready=False sector_rank=12 price=1.12 support=0.98 resistance=1.33 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=54.0 liquidity=11462453.01 spike=0.66
-- ASCM.CA: score=21.73 buy_ready=False sector_rank=12 price=54.85 support=42.51 resistance=61.9 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=64.21 liquidity=11244907.89 spike=0.45
-- ASPI.CA: score=22.73 buy_ready=False sector_rank=12 price=0.33 support=0.29 resistance=0.36 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=54.13 liquidity=171316602.58 spike=5.69
-- ATLC.CA: score=4.99 buy_ready=False sector_rank=18 price=5.09 support=4.9 resistance=6.06 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=34.83 liquidity=4698034.51 spike=0.41
-- ATQA.CA: score=18.05 buy_ready=False sector_rank=11 price=10.06 support=9.36 resistance=11.01 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=43.6 liquidity=33306377.77 spike=0.66
-- AXPH.CA: score=17.59 buy_ready=False sector_rank=12 price=1302.77 support=1238.91 resistance=1415.42 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=39.34 liquidity=10121220.28 spike=2.43
-- BINV.CA: score=9.12 buy_ready=False sector_rank=14 price=52.95 support=49.0 resistance=57.98 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=56.9 liquidity=490581.76 spike=0.07
-- BIOC.CA: score=17.73 buy_ready=False sector_rank=12 price=367.2 support=307.41 resistance=446.13 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=43.06 liquidity=42814787.02 spike=0.23
-- BTFH.CA: score=10.29 buy_ready=False sector_rank=18 price=2.13 support=2.08 resistance=2.59 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=22.45 liquidity=49781512.8 spike=0.54
-- CAED.CA: score=15.93 buy_ready=False sector_rank=12 price=101.71 support=89.03 resistance=116.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=51.82 liquidity=4197775.08 spike=0.18
-- CANA.CA: score=19.28 buy_ready=False sector_rank=6 price=33.25 support=31.17 resistance=34.89 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=55.4 liquidity=25684627.5 spike=1.29
-- CCAP.CA: score=11.63 buy_ready=False sector_rank=14 price=5.7 support=5.47 resistance=6.35 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=34.62 liquidity=213242470.56 spike=0.67
-- CCRS.CA: score=20.43 buy_ready=False sector_rank=12 price=2.23 support=1.85 resistance=2.49 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=69.49 liquidity=28009170.42 spike=1.35
-- CEFM.CA: score=5.14 buy_ready=False sector_rank=12 price=120.74 support=113.3 resistance=138.99 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=40.94 liquidity=409308.59 spike=0.24
-- CERA.CA: score=15.73 buy_ready=False sector_rank=12 price=1.01 support=0.96 resistance=1.19 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=37.5 liquidity=13124741.82 spike=0.45
-- CFGH.CA: score=2.7 buy_ready=False sector_rank=12 price=0.11 support=0.1 resistance=0.11 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=0.0 liquidity=4183.7 spike=1.98
-- CICH.CA: score=15.29 buy_ready=False sector_rank=18 price=10.0 support=9.62 resistance=10.87 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=20.9 liquidity=22459070.0 spike=8.26
-- CIEB.CA: score=17.11 buy_ready=False sector_rank=6 price=23.52 support=21.9 resistance=24.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=51.33 liquidity=4418490.81 spike=0.42
-- CIRA.CA: score=19.91 buy_ready=False sector_rank=4 price=38.97 support=35.8 resistance=40.11 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=46.56 liquidity=6763516.5 spike=0.38
-- CLHO.CA: score=15.66 buy_ready=False sector_rank=13 price=13.91 support=13.12 resistance=15.15 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=46.09 liquidity=23721932.91 spike=0.83
-- CNFN.CA: score=6.99 buy_ready=False sector_rank=18 price=3.93 support=3.63 resistance=4.32 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=43.59 liquidity=1705627.89 spike=0.31
-- COMI.CA: score=14.7 buy_ready=False sector_rank=6 price=125.5 support=123.86 resistance=131.36 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=36.21 liquidity=40167279.0 spike=0.12
-- COPR.CA: score=20.79 buy_ready=False sector_rank=12 price=0.49 support=0.36 resistance=0.54 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=67.56 liquidity=65655324.23 spike=1.53
-- COSG.CA: score=11.43 buy_ready=False sector_rank=12 price=1.32 support=1.27 resistance=1.49 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=47.27 liquidity=5701358.75 spike=0.31
-- CPCI.CA: score=1.95 buy_ready=False sector_rank=12 price=540.16 support=530.51 resistance=581.66 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=22.55 liquidity=2214655.89 spike=0.83
-- CSAG.CA: score=18.79 buy_ready=False sector_rank=9 price=34.34 support=29.39 resistance=36.81 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=59.24 liquidity=6382981.87 spike=0.76
-- DAPH.CA: score=11.15 buy_ready=False sector_rank=12 price=88.07 support=79.01 resistance=98.1 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=46.42 liquidity=3420991.07 spike=0.17
-- DEIN.CA: score=13.73 buy_ready=False sector_rank=12 price=10.35 support=7.9 resistance=12.42 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=0.0 spike=0.0
-- DOMT.CA: score=7.95 buy_ready=False sector_rank=8 price=24.55 support=22.77 resistance=26.5 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=47.13 liquidity=522006.63 spike=0.22
-- DSCW.CA: score=7.17 buy_ready=False sector_rank=12 price=1.43 support=1.38 resistance=1.66 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=31.71 liquidity=6438461.79 spike=0.54
-- DTPP.CA: score=15.73 buy_ready=False sector_rank=12 price=56.41 support=47.21 resistance=69.99 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=37.64 liquidity=10079959.28 spike=0.21
-- EALR.CA: score=8.35 buy_ready=False sector_rank=12 price=290.88 support=274.0 resistance=337.99 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=47.48 liquidity=2617338.28 spike=0.51
-- EASB.CA: score=1.62 buy_ready=False sector_rank=12 price=5.6 support=5.34 resistance=7.2 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=27.82 liquidity=889375.18 spike=0.19
-- EAST.CA: score=20.47 buy_ready=False sector_rank=8 price=33.48 support=31.6 resistance=36.09 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=37.45 liquidity=816696143.27 spike=2.52
-- EBSC.CA: score=6.5 buy_ready=False sector_rank=12 price=1.53 support=1.4 resistance=1.7 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=42.86 liquidity=763242.02 spike=0.29
-- ECAP.CA: score=7.18 buy_ready=False sector_rank=12 price=27.8 support=26.86 resistance=30.4 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=38.85 liquidity=1448574.56 spike=0.64
-- EDFM.CA: score=2.27 buy_ready=False sector_rank=12 price=356.46 support=312.0 resistance=378.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=30.89 liquidity=1118214.99 spike=1.71
-- EEII.CA: score=20.29 buy_ready=False sector_rank=12 price=2.06 support=1.73 resistance=2.29 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=52.63 liquidity=9553966.61 spike=0.65
-- EFIC.CA: score=18.95 buy_ready=False sector_rank=11 price=158.1 support=146.11 resistance=174.88 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=42.89 liquidity=9901487.18 spike=0.61
-- EFID.CA: score=21.43 buy_ready=False sector_rank=8 price=21.2 support=18.9 resistance=22.03 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=54.8 liquidity=11343844.81 spike=0.24
-- EFIH.CA: score=19.28 buy_ready=False sector_rank=2 price=23.51 support=23.1 resistance=26.18 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=37.66 liquidity=78442291.26 spike=1.44
-- EGAL.CA: score=9.05 buy_ready=False sector_rank=11 price=291.5 support=285.32 resistance=318.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=28.76 liquidity=40025282.0 spike=0.68
-- EGAS.CA: score=10.14 buy_ready=False sector_rank=15 price=49.17 support=47.61 resistance=61.68 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=46.44 liquidity=4560615.67 spike=0.98
-- EGBE.CA: score=12.13 buy_ready=False sector_rank=6 price=0.5 support=0.48 resistance=0.51 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=55.42 liquidity=75617.69 spike=1.18
-- EGCH.CA: score=16.05 buy_ready=False sector_rank=11 price=10.29 support=9.61 resistance=11.3 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=41.18 liquidity=15577464.99 spike=0.53
-- EGSA.CA: score=2.28 buy_ready=False sector_rank=19 price=8.92 support=8.85 resistance=9.12 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=16.67 liquidity=642.24 spike=0.06
-- EGTS.CA: score=18.77 buy_ready=False sector_rank=5 price=13.0 support=11.71 resistance=14.45 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=45.97 liquidity=21249436.0 spike=0.9
-- EHDR.CA: score=9.17 buy_ready=False sector_rank=12 price=2.06 support=1.9 resistance=2.28 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=42.19 liquidity=3434790.34 spike=0.51
-- ELEC.CA: score=10.08 buy_ready=False sector_rank=16 price=1.57 support=1.5 resistance=1.78 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=28.21 liquidity=9619214.48 spike=0.5
-- ELKA.CA: score=11.49 buy_ready=False sector_rank=12 price=1.42 support=1.38 resistance=1.63 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=39.58 liquidity=6761535.7 spike=0.52
-- ELNA.CA: score=7.73 buy_ready=False sector_rank=12 price=41.28 support=39.22 resistance=44.2 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=0.0 spike=0.0
-- ELSH.CA: score=14.11 buy_ready=False sector_rank=12 price=10.86 support=10.01 resistance=11.8 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=43.21 liquidity=4380152.8 spike=0.3
-- ELWA.CA: score=0.94 buy_ready=False sector_rank=12 price=1.08 support=1.06 resistance=1.4 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=31.58 liquidity=207055.45 spike=0.2
-- EMFD.CA: score=22.77 buy_ready=False sector_rank=5 price=12.8 support=11.5 resistance=13.09 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=16951155.45 spike=0.26
-- ENGC.CA: score=15.08 buy_ready=False sector_rank=12 price=36.92 support=34.4 resistance=43.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=36.24 liquidity=8348977.63 spike=0.42
-- EOSB.CA: score=10.64 buy_ready=False sector_rank=12 price=1.61 support=1.53 resistance=1.69 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=85199.59 spike=1.41
-- EPCO.CA: score=7.48 buy_ready=False sector_rank=12 price=8.47 support=8.02 resistance=9.98 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=43.48 liquidity=1746717.34 spike=0.45
-- EPPK.CA: score=7.73 buy_ready=False sector_rank=12 price=9.78 support=9.78 resistance=9.78 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=0.0 spike=0.0
-- ETEL.CA: score=9.28 buy_ready=False sector_rank=19 price=129.5 support=126.0 resistance=147.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=22.96 liquidity=75527119.5 spike=0.15
-- ETRS.CA: score=10.66 buy_ready=False sector_rank=12 price=10.93 support=10.61 resistance=11.58 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=49.39 liquidity=2924496.46 spike=0.18
-- EXPA.CA: score=9.7 buy_ready=False sector_rank=6 price=13.66 support=13.55 resistance=15.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=23.08 liquidity=12119028.92 spike=0.77
-- FAIT.CA: score=13.95 buy_ready=False sector_rank=6 price=48.09 support=43.07 resistance=50.93 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=60.15 liquidity=1251013.26 spike=0.38
-- FAITA.CA: score=14.71 buy_ready=False sector_rank=6 price=1.01 support=0.98 resistance=1.03 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=62.86 liquidity=17345.74 spike=0.5
-- FERC.CA: score=8.16 buy_ready=False sector_rank=11 price=65.37 support=61.0 resistance=72.69 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=47.48 liquidity=2110732.02 spike=0.27
-- FWRY.CA: score=29.84 buy_ready=False sector_rank=2 price=18.62 support=16.65 resistance=18.8 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=63.92 liquidity=283876008.13 spike=2.72
-- GBCO.CA: score=14.55 buy_ready=False sector_rank=21 price=21.86 support=21.1 resistance=23.67 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=36.52 liquidity=18377680.65 spike=0.27
-- GDWA.CA: score=8.8 buy_ready=False sector_rank=12 price=0.53 support=0.45 resistance=0.59 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=40.88 liquidity=3064797.77 spike=0.4
-- GGCC.CA: score=11.06 buy_ready=False sector_rank=12 price=0.52 support=0.5 resistance=0.62 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=36.31 liquidity=5323318.24 spike=0.34
-- GIHD.CA: score=10.59 buy_ready=False sector_rank=12 price=48.81 support=45.17 resistance=57.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=43.51 liquidity=4853812.97 spike=0.32
-- GMCI.CA: score=-1.24 buy_ready=False sector_rank=12 price=1.53 support=1.4 resistance=1.75 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=12.9 liquidity=23771.61 spike=0.07
-- GRCA.CA: score=11.1 buy_ready=False sector_rank=12 price=32.72 support=28.01 resistance=37.32 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=49.14 liquidity=2364150.97 spike=0.19
-- GSSC.CA: score=-0.79 buy_ready=False sector_rank=12 price=229.71 support=223.0 resistance=296.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=19.82 liquidity=474580.87 spike=0.18
-- HDBK.CA: score=14.7 buy_ready=False sector_rank=6 price=101.32 support=97.31 resistance=111.2 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=37.79 liquidity=13874355.48 spike=0.25
-- HELI.CA: score=16.77 buy_ready=False sector_rank=5 price=6.34 support=6.03 resistance=7.2 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=35.11 liquidity=39575105.15 spike=0.77
-- HRHO.CA: score=16.29 buy_ready=False sector_rank=18 price=26.6 support=22.92 resistance=27.36 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=78.03 liquidity=58364071.64 spike=0.4
-- ICID.CA: score=19.45 buy_ready=False sector_rank=12 price=17.87 support=16.01 resistance=18.5 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=61.07 liquidity=5493399.09 spike=2.11
-- IDRE.CA: score=8.1 buy_ready=False sector_rank=12 price=39.87 support=38.01 resistance=47.25 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=40.54 liquidity=2364171.33 spike=0.37
-- IFAP.CA: score=4.85 buy_ready=False sector_rank=3 price=15.83 support=15.39 resistance=18.1 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=33.97 liquidity=1450946.13 spike=0.29
-- INFI.CA: score=17.73 buy_ready=False sector_rank=12 price=135.74 support=115.05 resistance=178.25 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=40.23 liquidity=59543439.33 spike=0.8
-- IRON.CA: score=13.01 buy_ready=False sector_rank=11 price=24.81 support=23.5 resistance=27.22 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=44.23 liquidity=4961875.84 spike=0.62
-- ISMA.CA: score=10.12 buy_ready=False sector_rank=12 price=20.73 support=18.1 resistance=22.54 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=46.47 liquidity=2389319.02 spike=0.23
-- ISMQ.CA: score=14.04 buy_ready=False sector_rank=11 price=6.9 support=6.32 resistance=7.34 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=46.26 liquidity=5986591.88 spike=0.65
-- ISPH.CA: score=15.66 buy_ready=False sector_rank=13 price=10.2 support=9.7 resistance=10.72 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=39.62 liquidity=19950710.03 spike=0.48
-- JUFO.CA: score=9.43 buy_ready=False sector_rank=8 price=22.09 support=21.57 resistance=25.51 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=27.65 liquidity=10400369.69 spike=0.45
-- KABO.CA: score=22.54 buy_ready=False sector_rank=7 price=7.61 support=6.66 resistance=8.22 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=61.4 liquidity=15046560.75 spike=0.56
-- KWIN.CA: score=6.47 buy_ready=False sector_rank=12 price=65.7 support=63.61 resistance=85.83 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=40.62 liquidity=2741135.27 spike=0.3
-- KZPC.CA: score=7.39 buy_ready=False sector_rank=12 price=10.66 support=9.9 resistance=14.77 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=32.07 liquidity=8657913.3 spike=0.56
-- LCSW.CA: score=18.11 buy_ready=False sector_rank=10 price=39.84 support=35.57 resistance=44.38 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=47.72 liquidity=11180458.6 spike=0.48
-- LUTS.CA: score=8.73 buy_ready=False sector_rank=12 price=0.59 support=0.57 resistance=0.84 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=24.11 liquidity=43753019.74 spike=0.74
-- MAAL.CA: score=15.73 buy_ready=False sector_rank=12 price=6.18 support=5.66 resistance=7.55 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=36.16 liquidity=17663267.63 spike=0.47
-- MASR.CA: score=15.73 buy_ready=False sector_rank=12 price=6.45 support=6.0 resistance=7.11 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=40.86 liquidity=18220585.11 spike=0.74
-- MBSC.CA: score=10.11 buy_ready=False sector_rank=10 price=328.05 support=315.0 resistance=397.9 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=32.76 liquidity=24225835.5 spike=0.49
-- MCQE.CA: score=13.24 buy_ready=False sector_rank=10 price=176.5 support=167.03 resistance=205.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=38.31 liquidity=7132718.0 spike=0.19
-- MCRO.CA: score=8.73 buy_ready=False sector_rank=12 price=1.25 support=1.22 resistance=1.48 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=26.67 liquidity=12040986.25 spike=0.28
-- MENA.CA: score=21.75 buy_ready=False sector_rank=5 price=6.65 support=5.75 resistance=7.9 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=51.96 liquidity=15694705.13 spike=1.49
-- MEPA.CA: score=9.9 buy_ready=False sector_rank=12 price=1.31 support=1.25 resistance=1.5 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=41.46 liquidity=4167255.23 spike=0.47
-- MFPC.CA: score=18.05 buy_ready=False sector_rank=11 price=39.2 support=36.02 resistance=45.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=50.82 liquidity=117077231.08 spike=0.61
-- MFSC.CA: score=6.57 buy_ready=False sector_rank=12 price=34.12 support=32.01 resistance=39.48 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=44.96 liquidity=833688.05 spike=0.54
-- MHOT.CA: score=5.8 buy_ready=False sector_rank=17 price=15.66 support=14.22 resistance=17.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=41.04 liquidity=338694.48 spike=0.05
-- MICH.CA: score=15.81 buy_ready=False sector_rank=12 price=45.26 support=39.5 resistance=48.5 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=45.78 liquidity=4074169.27 spike=0.38
-- MILS.CA: score=3.62 buy_ready=False sector_rank=12 price=131.21 support=124.0 resistance=163.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=30.27 liquidity=2883471.11 spike=0.38
-- MIPH.CA: score=11.81 buy_ready=False sector_rank=13 price=783.19 support=748.0 resistance=820.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=57.04 liquidity=148806.1 spike=0.15
-- MOED.CA: score=17.83 buy_ready=False sector_rank=12 price=0.52 support=0.44 resistance=0.54 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=55.17 liquidity=13547915.7 spike=1.05
-- MOIL.CA: score=0.01 buy_ready=False sector_rank=15 price=0.66 support=0.63 resistance=0.71 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=33.67 liquidity=256353.13 spike=1.09
-- MOIN.CA: score=8.55 buy_ready=False sector_rank=12 price=29.99 support=28.0 resistance=35.5 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=42.99 liquidity=3819226.47 spike=0.37
-- MOSC.CA: score=12.45 buy_ready=False sector_rank=12 price=279.22 support=250.1 resistance=309.1 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=55.49 liquidity=715640.86 spike=0.06
-- MPCI.CA: score=17.73 buy_ready=False sector_rank=12 price=314.11 support=300.43 resistance=362.04 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=39.57 liquidity=46929288.25 spike=0.48
-- MPCO.CA: score=27.24 buy_ready=False sector_rank=3 price=2.08 support=1.83 resistance=2.58 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=55.93 liquidity=241482441.7 spike=2.42
-- MPRC.CA: score=21.73 buy_ready=False sector_rank=12 price=38.66 support=33.51 resistance=40.8 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=49.95 liquidity=13634608.75 spike=0.56
-- MTIE.CA: score=9.84 buy_ready=False sector_rank=21 price=6.63 support=6.15 resistance=7.72 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=42.51 liquidity=5295792.15 spike=0.14
-- NAHO.CA: score=-1.27 buy_ready=False sector_rank=12 price=0.12 support=0.12 resistance=0.13 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=27.27 liquidity=1638.04 spike=0.14
-- NCCW.CA: score=6.22 buy_ready=False sector_rank=12 price=5.26 support=5.07 resistance=6.34 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=30.57 liquidity=5490056.86 spike=0.33
-- NEDA.CA: score=9.76 buy_ready=False sector_rank=12 price=2.46 support=2.34 resistance=2.54 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=29596.26 spike=0.2
-- NHPS.CA: score=8.2 buy_ready=False sector_rank=12 price=59.52 support=53.38 resistance=69.97 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=44.34 liquidity=2465020.82 spike=0.42
-- NINH.CA: score=6.83 buy_ready=False sector_rank=12 price=14.86 support=13.71 resistance=18.5 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=37.42 liquidity=1098792.95 spike=0.12
-- NIPH.CA: score=9.66 buy_ready=False sector_rank=13 price=255.02 support=250.01 resistance=364.88 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=22.53 liquidity=71487717.64 spike=0.54
-- OBRI.CA: score=8.52 buy_ready=False sector_rank=12 price=22.71 support=20.25 resistance=26.2 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=43.32 liquidity=2792126.26 spike=0.36
-- OCDI.CA: score=22.77 buy_ready=False sector_rank=5 price=25.23 support=22.16 resistance=26.64 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=46.24 liquidity=26123671.36 spike=0.88
-- OCPH.CA: score=-0.13 buy_ready=False sector_rank=12 price=186.44 support=180.0 resistance=224.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=29.76 liquidity=1139148.41 spike=0.28
-- ODIN.CA: score=7.09 buy_ready=False sector_rank=12 price=2.09 support=1.94 resistance=2.28 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=46.34 liquidity=1355661.72 spike=0.2
-- OFH.CA: score=10.11 buy_ready=False sector_rank=12 price=0.73 support=0.67 resistance=0.81 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=48.5 liquidity=3378948.13 spike=0.21
-- OIH.CA: score=15.63 buy_ready=False sector_rank=14 price=1.57 support=1.46 resistance=1.8 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=38.6 liquidity=14530650.36 spike=0.4
-- OLFI.CA: score=9.48 buy_ready=False sector_rank=8 price=20.04 support=19.32 resistance=21.24 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=39.74 liquidity=3047022.02 spike=0.47
-- ORAS.CA: score=5.0 buy_ready=False sector_rank=20 price=71.05 support=71.05 resistance=71.05 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=0.0 spike=0.0
-- ORHD.CA: score=18.77 buy_ready=False sector_rank=5 price=11.0 support=9.52 resistance=11.4 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=60.91 liquidity=57644796.0 spike=0.63
-- ORWE.CA: score=5.61 buy_ready=False sector_rank=7 price=23.62 support=23.6 resistance=26.75 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=16.47 liquidity=6075914.54 spike=0.39
-- PHAR.CA: score=16.66 buy_ready=False sector_rank=13 price=102.61 support=98.11 resistance=113.97 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=43.84 liquidity=37129839.16 spike=0.76
-- PHDC.CA: score=16.77 buy_ready=False sector_rank=5 price=11.1 support=10.81 resistance=12.8 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=36.93 liquidity=33203986.14 spike=0.26
-- PHTV.CA: score=11.76 buy_ready=False sector_rank=12 price=335.0 support=312.0 resistance=349.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=62.27 liquidity=25125.0 spike=0.02
-- POUL.CA: score=11.43 buy_ready=False sector_rank=8 price=6.81 support=6.63 resistance=10.4 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=25.1 liquidity=41330243.77 spike=0.42
-- PRCL.CA: score=10.84 buy_ready=False sector_rank=10 price=18.78 support=16.78 resistance=23.06 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=46.96 liquidity=4733837.21 spike=0.2
-- PRDC.CA: score=11.81 buy_ready=False sector_rank=5 price=6.4 support=5.8 resistance=7.08 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=50.1 liquidity=5038278.48 spike=0.31
-- PRMH.CA: score=13.87 buy_ready=False sector_rank=12 price=2.04 support=1.84 resistance=2.66 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=41.89 liquidity=12470668.69 spike=1.07
-- RACC.CA: score=15.18 buy_ready=False sector_rank=12 price=8.3 support=6.96 resistance=8.55 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=53.41 liquidity=4447721.1 spike=0.7
-- RAKT.CA: score=-1.08 buy_ready=False sector_rank=12 price=21.36 support=20.31 resistance=23.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=0.0 liquidity=192453.61 spike=0.95
-- RAYA.CA: score=26.4 buy_ready=False sector_rank=1 price=6.61 support=5.43 resistance=6.75 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=64.5 liquidity=34081511.02 spike=0.79
-- RMDA.CA: score=6.64 buy_ready=False sector_rank=13 price=5.07 support=4.92 resistance=5.72 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=31.52 liquidity=7981290.6 spike=0.41
-- ROTO.CA: score=11.46 buy_ready=False sector_rank=12 price=30.55 support=29.52 resistance=36.8 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=36.7 liquidity=5732462.96 spike=0.74
-- RREI.CA: score=8.45 buy_ready=False sector_rank=12 price=2.61 support=2.41 resistance=3.06 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=41.75 liquidity=2721848.83 spike=0.32
-- RTVC.CA: score=9.73 buy_ready=False sector_rank=12 price=3.11 support=2.77 resistance=3.15 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=0.0 spike=0.0
-- RUBX.CA: score=17.17 buy_ready=False sector_rank=12 price=13.11 support=12.03 resistance=15.98 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=42.3 liquidity=45666206.01 spike=1.22
-- SAUD.CA: score=18.7 buy_ready=False sector_rank=6 price=22.0 support=20.4 resistance=24.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=45.55 liquidity=10137820.0 spike=0.45
-- SCEM.CA: score=21.87 buy_ready=False sector_rank=10 price=98.9 support=92.15 resistance=106.55 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=46.93 liquidity=89215812.28 spike=1.88
-- SCFM.CA: score=1.46 buy_ready=False sector_rank=12 price=210.0 support=205.51 resistance=240.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=27.02 liquidity=730170.0 spike=0.25
-- SCTS.CA: score=15.57 buy_ready=False sector_rank=4 price=511.53 support=445.25 resistance=563.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=59.36 liquidity=2429767.49 spike=0.41
-- SDTI.CA: score=23.67 buy_ready=False sector_rank=12 price=89.1 support=80.22 resistance=97.96 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=56.1 liquidity=53158484.69 spike=1.97
-- SEIG.CA: score=12.02 buy_ready=False sector_rank=12 price=222.5 support=211.5 resistance=254.5 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=43.49 liquidity=4284015.0 spike=0.9
-- SIPC.CA: score=8.72 buy_ready=False sector_rank=12 price=4.63 support=4.57 resistance=5.89 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=32.09 liquidity=8990191.6 spike=0.29
-- SKPC.CA: score=16.05 buy_ready=False sector_rank=11 price=14.75 support=13.85 resistance=15.55 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=45.22 liquidity=16647130.25 spike=0.47
-- SMFR.CA: score=19.0 buy_ready=False sector_rank=12 price=223.92 support=201.0 resistance=264.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=52.68 liquidity=7271354.1 spike=0.74
-- SNFC.CA: score=21.66 buy_ready=False sector_rank=12 price=11.52 support=10.95 resistance=11.69 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=58.52 liquidity=7924354.87 spike=0.92
-- SPIN.CA: score=15.99 buy_ready=False sector_rank=7 price=15.5 support=13.79 resistance=16.48 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=49.91 liquidity=3449974.5 spike=0.71
-- SPMD.CA: score=4.15 buy_ready=False sector_rank=12 price=0.31 support=0.31 resistance=0.37 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=32.84 liquidity=3414744.87 spike=0.52
-- SUGR.CA: score=29.43 buy_ready=False sector_rank=8 price=54.35 support=47.1 resistance=55.99 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=61.38 liquidity=107917302.62 spike=4.49
-- SVCE.CA: score=15.73 buy_ready=False sector_rank=12 price=8.95 support=8.4 resistance=10.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=44.77 liquidity=50378761.33 spike=0.89
-- SWDY.CA: score=17.46 buy_ready=False sector_rank=16 price=116.89 support=112.02 resistance=123.45 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=38.01 liquidity=15548590.83 spike=0.38
-- TALM.CA: score=11.9 buy_ready=False sector_rank=4 price=19.85 support=19.15 resistance=21.5 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=45.95 liquidity=5758544.66 spike=0.53
-- TMGH.CA: score=21.77 buy_ready=False sector_rank=5 price=87.3 support=76.6 resistance=89.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=58.72 liquidity=153897159.58 spike=0.57
-- TRTO.CA: score=4.73 buy_ready=False sector_rank=12 price=0.06 support=0.06 resistance=0.06 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=1794.6 spike=0.58
-- UEFM.CA: score=-0.81 buy_ready=False sector_rank=12 price=468.61 support=463.5 resistance=540.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=23.83 liquidity=454551.69 spike=0.4
-- UEGC.CA: score=15.73 buy_ready=False sector_rank=12 price=1.41 support=1.37 resistance=1.59 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=38.1 liquidity=14560559.24 spike=0.7
-- UNIP.CA: score=13.56 buy_ready=False sector_rank=12 price=0.32 support=0.28 resistance=0.34 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=54.95 liquidity=2823780.21 spike=0.5
-- UNIT.CA: score=10.7 buy_ready=False sector_rank=5 price=16.31 support=14.16 resistance=19.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=44.96 liquidity=2930091.4 spike=0.7
-- WCDF.CA: score=1.31 buy_ready=False sector_rank=12 price=498.12 support=466.66 resistance=565.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=22.8 liquidity=577321.07 spike=0.6
-- WKOL.CA: score=8.23 buy_ready=False sector_rank=12 price=169.06 support=160.06 resistance=193.0 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=39.93 liquidity=2499213.94 spike=0.48
-- ZEOT.CA: score=16.64 buy_ready=False sector_rank=12 price=12.83 support=10.75 resistance=13.98 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=58.94 liquidity=4909874.18 spike=0.24
-- ZMID.CA: score=19.77 buy_ready=False sector_rank=5 price=6.72 support=6.01 resistance=7.2 source=Yahoo Finance as_of=2026-12-05T22:00:00+00:00 freshness=FRESH RSI=45.31 liquidity=40737875.21 spike=0.44
+- AALR.CA: score=8.5 buy_ready=False sector_rank=17 price=223.19 support=201.06 resistance=269.99 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=41.39 liquidity=3148764.55 spike=0.36
+- ABUK.CA: score=10.76 buy_ready=False sector_rank=14 price=70.83 support=68.05 resistance=84.6 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=28.34 liquidity=82386624.93 spike=0.47
+- ACAMD.CA: score=13.79 buy_ready=False sector_rank=17 price=1.9 support=1.82 resistance=2.1 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=48.15 liquidity=94345141.02 spike=1.22
+- ACGC.CA: score=24.68 buy_ready=False sector_rank=3 price=13.61 support=12.74 resistance=14.2 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.34 liquidity=31160938.03 spike=3.14
+- ADCI.CA: score=-0.12 buy_ready=False sector_rank=17 price=231.4 support=217.26 resistance=266.29 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=21.73 liquidity=532682.79 spike=0.26
+- ADIB.CA: score=23.02 buy_ready=False sector_rank=5 price=47.7 support=44.5 resistance=50.44 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=52.02 liquidity=32767324.72 spike=0.56
+- ADPC.CA: score=6.59 buy_ready=False sector_rank=17 price=2.96 support=2.71 resistance=3.25 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=54.17 liquidity=1233372.82 spike=0.18
+- AFDI.CA: score=16.75 buy_ready=False sector_rank=17 price=51.04 support=40.0 resistance=54.9 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=73.55 liquidity=7397482.53 spike=0.79
+- AFMC.CA: score=14.35 buy_ready=False sector_rank=17 price=132.11 support=125.01 resistance=166.23 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=40.33 liquidity=20022988.02 spike=0.82
+- AJWA.CA: score=19.35 buy_ready=False sector_rank=17 price=314.92 support=206.4 resistance=327.7 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=74.49 liquidity=10672009.42 spike=0.16
+- ALCN.CA: score=9.19 buy_ready=False sector_rank=9 price=30.96 support=30.35 resistance=33.89 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=39.2 liquidity=3809287.33 spike=0.38
+- ALUM.CA: score=9.35 buy_ready=False sector_rank=17 price=19.89 support=17.93 resistance=22.5 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.36 liquidity=1995464.19 spike=0.58
+- AMER.CA: score=18.27 buy_ready=False sector_rank=4 price=3.9 support=3.37 resistance=4.74 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=44.29 liquidity=76980218.18 spike=0.82
+- AMES.CA: score=8.35 buy_ready=False sector_rank=17 price=34.85 support=34.51 resistance=54.49 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=28.86 liquidity=108166379.76 spike=0.44
+- AMIA.CA: score=9.0 buy_ready=False sector_rank=17 price=15.15 support=14.5 resistance=18.43 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=30.53 liquidity=9652761.66 spike=0.84
+- AMOC.CA: score=9.07 buy_ready=False sector_rank=19 price=11.98 support=11.54 resistance=13.77 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=22.06 liquidity=42130208.15 spike=0.42
+- APSW.CA: score=0.4 buy_ready=False sector_rank=17 price=7.34 support=7.21 resistance=8.07 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=17.24 liquidity=51438.72 spike=0.17
+- ARAB.CA: score=21.77 buy_ready=False sector_rank=4 price=0.26 support=0.24 resistance=0.29 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=52.22 liquidity=95225347.08 spike=1.25
+- ARCC.CA: score=21.35 buy_ready=False sector_rank=10 price=67.32 support=64.35 resistance=74.2 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=47.03 liquidity=35189577.56 spike=1.49
+- AREH.CA: score=17.35 buy_ready=False sector_rank=17 price=1.12 support=0.98 resistance=1.33 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=58.7 liquidity=10526071.4 spike=0.6
+- ASCM.CA: score=19.35 buy_ready=False sector_rank=17 price=55.0 support=42.51 resistance=61.9 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=67.78 liquidity=23892935.0 spike=0.92
+- ASPI.CA: score=15.65 buy_ready=False sector_rank=17 price=0.33 support=0.29 resistance=0.36 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=34323968.62 spike=1.15
+- ATLC.CA: score=8.36 buy_ready=False sector_rank=12 price=5.1 support=4.9 resistance=6.06 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=41.76 liquidity=4415044.42 spike=0.39
+- ATQA.CA: score=15.76 buy_ready=False sector_rank=14 price=9.94 support=9.36 resistance=11.01 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=46.23 liquidity=24911358.57 spike=0.52
+- AXPH.CA: score=0.79 buy_ready=False sector_rank=17 price=1300.34 support=1238.91 resistance=1415.42 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=33.98 liquidity=1435575.32 spike=0.35
+- BINV.CA: score=10.58 buy_ready=False sector_rank=16 price=53.04 support=49.0 resistance=57.98 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=59.12 liquidity=1987939.23 spike=0.3
+- BIOC.CA: score=17.35 buy_ready=False sector_rank=17 price=370.4 support=354.31 resistance=446.13 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=45.64 liquidity=104490949.48 spike=0.59
+- BTFH.CA: score=16.24 buy_ready=False sector_rank=12 price=2.21 support=2.08 resistance=2.59 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=36.54 liquidity=101990478.53 spike=1.15
+- CAED.CA: score=14.96 buy_ready=False sector_rank=17 price=100.7 support=89.03 resistance=116.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=53.76 liquidity=5610298.93 spike=0.25
+- CANA.CA: score=15.31 buy_ready=False sector_rank=5 price=33.17 support=31.2 resistance=34.89 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=56.44 liquidity=6291784.76 spike=0.33
+- CCAP.CA: score=11.59 buy_ready=False sector_rank=16 price=5.7 support=5.47 resistance=6.35 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=31.54 liquidity=188268212.1 spike=0.58
+- CCRS.CA: score=19.35 buy_ready=False sector_rank=17 price=2.2 support=1.85 resistance=2.49 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=65.57 liquidity=12262597.87 spike=0.61
+- CEFM.CA: score=5.31 buy_ready=False sector_rank=17 price=120.4 support=113.3 resistance=138.99 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=44.55 liquidity=956457.61 spike=0.58
+- CERA.CA: score=14.83 buy_ready=False sector_rank=17 price=1.01 support=0.96 resistance=1.19 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=44.44 liquidity=9479259.97 spike=0.36
+- CFGH.CA: score=5.35 buy_ready=False sector_rank=17 price=0.11 support=0.1 resistance=0.11 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=1070.0 spike=0.49
+- CICH.CA: score=2.21 buy_ready=False sector_rank=12 price=10.0 support=9.62 resistance=10.87 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=30.11 liquidity=1271510.0 spike=0.47
+- CIEB.CA: score=18.32 buy_ready=False sector_rank=5 price=23.7 support=22.3 resistance=24.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=55.4 liquidity=5295148.97 spike=0.52
+- CIRA.CA: score=14.86 buy_ready=False sector_rank=8 price=38.79 support=36.02 resistance=40.11 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=48.71 liquidity=2311961.63 spike=0.13
+- CLHO.CA: score=13.87 buy_ready=False sector_rank=18 price=13.51 support=13.12 resistance=15.15 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=42.74 liquidity=40483107.48 spike=1.37
+- CNFN.CA: score=10.72 buy_ready=False sector_rank=12 price=3.99 support=3.63 resistance=4.32 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.44 liquidity=1776268.2 spike=0.33
+- COMI.CA: score=18.02 buy_ready=False sector_rank=5 price=126.89 support=123.86 resistance=131.36 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=44.82 liquidity=238663212.48 spike=0.7
+- COPR.CA: score=19.35 buy_ready=False sector_rank=17 price=0.47 support=0.36 resistance=0.54 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=65.8 liquidity=35306030.1 spike=0.81
+- COSG.CA: score=15.35 buy_ready=False sector_rank=17 price=1.32 support=1.27 resistance=1.49 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=52.0 liquidity=12406082.53 spike=0.67
+- CPCI.CA: score=0.22 buy_ready=False sector_rank=17 price=539.81 support=530.51 resistance=580.7 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=19.02 liquidity=863156.19 spike=0.33
+- CSAG.CA: score=17.05 buy_ready=False sector_rank=9 price=34.43 support=32.04 resistance=36.81 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=59.39 liquidity=4678141.86 spike=0.57
+- DAPH.CA: score=12.95 buy_ready=False sector_rank=17 price=86.51 support=79.01 resistance=98.1 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.83 liquidity=7598173.49 spike=0.39
+- DEIN.CA: score=13.35 buy_ready=False sector_rank=17 price=10.35 support=7.9 resistance=12.42 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=0.0 spike=0.0
+- DOMT.CA: score=7.5 buy_ready=False sector_rank=11 price=24.35 support=22.77 resistance=26.5 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.26 liquidity=368707.71 spike=0.17
+- DSCW.CA: score=11.03 buy_ready=False sector_rank=17 price=1.43 support=1.38 resistance=1.66 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=36.11 liquidity=5678585.56 spike=0.52
+- DTPP.CA: score=14.58 buy_ready=False sector_rank=17 price=56.63 support=48.28 resistance=69.99 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=44.11 liquidity=9228651.49 spike=0.19
+- EALR.CA: score=7.31 buy_ready=False sector_rank=17 price=288.41 support=274.0 resistance=337.99 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=42.41 liquidity=1956285.05 spike=0.42
+- EASB.CA: score=1.32 buy_ready=False sector_rank=17 price=5.59 support=5.34 resistance=7.2 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=31.09 liquidity=963056.41 spike=0.21
+- EAST.CA: score=20.33 buy_ready=False sector_rank=11 price=33.5 support=31.6 resistance=36.09 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=43.54 liquidity=967354375.0 spike=2.6
+- EBSC.CA: score=8.29 buy_ready=False sector_rank=17 price=1.55 support=1.4 resistance=1.7 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=52.27 liquidity=936210.82 spike=0.35
+- ECAP.CA: score=5.82 buy_ready=False sector_rank=17 price=27.43 support=26.86 resistance=30.4 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=40.43 liquidity=2326585.2 spike=1.07
+- EDFM.CA: score=6.39 buy_ready=False sector_rank=17 price=356.4 support=312.0 resistance=378.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=35.25 liquidity=978317.98 spike=1.53
+- EEII.CA: score=15.09 buy_ready=False sector_rank=17 price=2.05 support=1.79 resistance=2.29 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=63.83 liquidity=4738279.69 spike=0.32
+- EFIC.CA: score=15.75 buy_ready=False sector_rank=14 price=158.0 support=146.11 resistance=174.7 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=49.06 liquidity=6987234.0 spike=0.54
+- EFID.CA: score=21.13 buy_ready=False sector_rank=11 price=20.8 support=19.32 resistance=22.03 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=49.57 liquidity=11447196.38 spike=0.25
+- EFIH.CA: score=15.96 buy_ready=False sector_rank=6 price=23.61 support=23.4 resistance=26.18 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=38.64 liquidity=15160028.61 spike=0.29
+- EGAL.CA: score=9.76 buy_ready=False sector_rank=14 price=294.09 support=285.32 resistance=318.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=33.19 liquidity=13892517.34 spike=0.25
+- EGAS.CA: score=7.21 buy_ready=False sector_rank=19 price=49.08 support=47.63 resistance=61.68 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=49.86 liquidity=2137090.52 spike=0.46
+- EGBE.CA: score=10.06 buy_ready=False sector_rank=5 price=0.5 support=0.48 resistance=0.51 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=55.42 liquidity=38450.0 spike=0.59
+- EGCH.CA: score=15.76 buy_ready=False sector_rank=14 price=10.15 support=9.61 resistance=11.3 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=43.43 liquidity=13330948.6 spike=0.48
+- EGSA.CA: score=2.69 buy_ready=False sector_rank=15 price=8.92 support=8.85 resistance=9.12 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=16.67 liquidity=0.0 spike=0.0
+- EGTS.CA: score=19.49 buy_ready=False sector_rank=4 price=13.0 support=11.71 resistance=14.45 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.55 liquidity=25572651.0 spike=1.11
+- EHDR.CA: score=8.73 buy_ready=False sector_rank=17 price=2.08 support=1.9 resistance=2.28 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=47.54 liquidity=3374510.76 spike=0.53
+- ELEC.CA: score=15.85 buy_ready=False sector_rank=13 price=1.59 support=1.5 resistance=1.78 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=37.14 liquidity=12200402.57 spike=0.68
+- ELKA.CA: score=8.47 buy_ready=False sector_rank=17 price=1.43 support=1.38 resistance=1.63 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=46.51 liquidity=4117491.8 spike=0.32
+- ELNA.CA: score=7.4 buy_ready=False sector_rank=17 price=41.28 support=39.22 resistance=44.2 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=49824.96 spike=0.32
+- ELSH.CA: score=9.89 buy_ready=False sector_rank=17 price=10.73 support=10.01 resistance=11.8 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=44.87 liquidity=3537766.69 spike=0.25
+- ELWA.CA: score=5.6 buy_ready=False sector_rank=17 price=1.08 support=1.06 resistance=1.36 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=36.36 liquidity=249806.17 spike=0.27
+- EMFD.CA: score=23.27 buy_ready=False sector_rank=4 price=12.85 support=11.5 resistance=13.09 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.95 liquidity=51720429.14 spike=0.78
+- ENGC.CA: score=10.51 buy_ready=False sector_rank=17 price=36.8 support=35.6 resistance=43.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=43.11 liquidity=4153542.31 spike=0.21
+- EOSB.CA: score=9.37 buy_ready=False sector_rank=17 price=1.61 support=1.53 resistance=1.69 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=21218.19 spike=0.37
+- EPCO.CA: score=12.01 buy_ready=False sector_rank=17 price=8.3 support=8.02 resistance=9.98 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=42.55 liquidity=5620403.23 spike=1.52
+- EPPK.CA: score=7.35 buy_ready=False sector_rank=17 price=9.78 support=9.78 resistance=9.78 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=0.0 spike=0.0
+- ETEL.CA: score=9.69 buy_ready=False sector_rank=15 price=132.7 support=129.03 resistance=147.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=32.75 liquidity=314386330.47 spike=0.61
+- ETRS.CA: score=11.26 buy_ready=False sector_rank=17 price=11.01 support=10.61 resistance=11.58 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=55.63 liquidity=3911875.1 spike=0.24
+- EXPA.CA: score=10.52 buy_ready=False sector_rank=5 price=13.61 support=13.4 resistance=15.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=24.14 liquidity=18962608.37 spike=1.25
+- FAIT.CA: score=14.73 buy_ready=False sector_rank=5 price=48.21 support=43.07 resistance=50.93 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=63.32 liquidity=1713479.79 spike=0.51
+- FAITA.CA: score=15.03 buy_ready=False sector_rank=5 price=1.01 support=0.98 resistance=1.03 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=61.76 liquidity=6161.0 spike=0.19
+- FERC.CA: score=9.35 buy_ready=False sector_rank=14 price=65.94 support=61.0 resistance=71.7 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=55.19 liquidity=1590472.86 spike=0.25
+- FWRY.CA: score=21.38 buy_ready=False sector_rank=6 price=18.5 support=16.65 resistance=18.94 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=70.03 liquidity=190922442.0 spike=1.71
+- GBCO.CA: score=14.49 buy_ready=False sector_rank=21 price=21.6 support=21.1 resistance=23.67 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=36.9 liquidity=59307337.05 spike=0.9
+- GDWA.CA: score=8.58 buy_ready=False sector_rank=17 price=0.53 support=0.45 resistance=0.59 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=48.2 liquidity=3227785.3 spike=0.43
+- GGCC.CA: score=9.65 buy_ready=False sector_rank=17 price=0.52 support=0.5 resistance=0.62 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=38.93 liquidity=4299901.97 spike=0.28
+- GIHD.CA: score=9.22 buy_ready=False sector_rank=17 price=48.52 support=45.17 resistance=57.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=45.99 liquidity=3872817.92 spike=0.26
+- GMCI.CA: score=0.03 buy_ready=False sector_rank=17 price=1.49 support=1.45 resistance=1.75 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=11.43 liquidity=515516.16 spike=1.58
+- GRCA.CA: score=14.35 buy_ready=False sector_rank=17 price=32.7 support=28.01 resistance=37.32 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=53.12 liquidity=6001594.64 spike=0.5
+- GSSC.CA: score=-0.82 buy_ready=False sector_rank=17 price=232.59 support=223.0 resistance=296.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=23.93 liquidity=832904.78 spike=0.33
+- GTWL.CA: score=9.17 buy_ready=False sector_rank=17 price=54.31 support=49.7 resistance=158.99 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=21.12 liquidity=310397353.44 spike=1.41
+- HDBK.CA: score=15.02 buy_ready=False sector_rank=5 price=100.39 support=98.07 resistance=111.2 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=37.61 liquidity=29008593.83 spike=0.53
+- HELI.CA: score=17.27 buy_ready=False sector_rank=4 price=6.38 support=6.03 resistance=7.2 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=40.46 liquidity=30453660.93 spike=0.6
+- HRHO.CA: score=20.86 buy_ready=False sector_rank=12 price=27.3 support=23.52 resistance=27.5 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=81.17 liquidity=314316002.32 spike=1.96
+- ICID.CA: score=14.68 buy_ready=False sector_rank=17 price=17.42 support=16.01 resistance=18.5 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.5 liquidity=2944572.29 spike=1.19
+- IDRE.CA: score=5.83 buy_ready=False sector_rank=17 price=40.05 support=38.01 resistance=47.25 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=46.1 liquidity=482562.44 spike=0.08
+- IFAP.CA: score=24.4 buy_ready=False sector_rank=2 price=16.12 support=15.39 resistance=18.1 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=46.3 liquidity=35040948.54 spike=5.79
+- INFI.CA: score=12.35 buy_ready=False sector_rank=17 price=133.75 support=123.02 resistance=178.25 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=19.47 liquidity=16003455.0 spike=0.22
+- IRON.CA: score=14.98 buy_ready=False sector_rank=14 price=25.45 support=23.5 resistance=27.22 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=56.93 liquidity=7221488.62 spike=0.88
+- ISMA.CA: score=8.11 buy_ready=False sector_rank=17 price=20.61 support=18.1 resistance=22.54 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=52.06 liquidity=2755412.81 spike=0.28
+- ISMQ.CA: score=19.56 buy_ready=False sector_rank=14 price=6.95 support=6.32 resistance=7.34 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=48.89 liquidity=18395474.95 spike=1.9
+- ISPH.CA: score=17.13 buy_ready=False sector_rank=18 price=10.4 support=9.7 resistance=10.72 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=46.89 liquidity=33888835.56 spike=0.81
+- JUFO.CA: score=11.04 buy_ready=False sector_rank=11 price=22.01 support=21.57 resistance=25.51 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=29.55 liquidity=9912797.87 spike=0.44
+- KABO.CA: score=24.4 buy_ready=False sector_rank=3 price=7.62 support=6.66 resistance=8.22 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=63.4 liquidity=17813951.91 spike=0.66
+- KWIN.CA: score=4.9 buy_ready=False sector_rank=17 price=66.36 support=63.61 resistance=85.83 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=48.79 liquidity=1543135.45 spike=0.19
+- KZPC.CA: score=5.44 buy_ready=False sector_rank=17 price=10.49 support=9.9 resistance=14.77 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=33.08 liquidity=7088365.59 spike=0.49
+- LCSW.CA: score=18.37 buy_ready=False sector_rank=10 price=39.92 support=37.01 resistance=44.38 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.48 liquidity=10684148.39 spike=0.5
+- LUTS.CA: score=9.95 buy_ready=False sector_rank=17 price=0.6 support=0.57 resistance=0.84 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=30.46 liquidity=108659834.4 spike=1.8
+- MAAL.CA: score=15.35 buy_ready=False sector_rank=17 price=6.24 support=5.66 resistance=7.55 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=43.07 liquidity=39389911.2 spike=1.0
+- MASR.CA: score=15.35 buy_ready=False sector_rank=17 price=6.42 support=6.0 resistance=7.11 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=44.19 liquidity=20191047.9 spike=0.83
+- MBSC.CA: score=15.37 buy_ready=False sector_rank=10 price=328.05 support=324.0 resistance=397.9 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=35.72 liquidity=22174538.92 spike=0.45
+- MCQE.CA: score=19.37 buy_ready=False sector_rank=10 price=177.3 support=167.03 resistance=205.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=47.38 liquidity=31849108.75 spike=0.87
+- MCRO.CA: score=13.57 buy_ready=False sector_rank=17 price=1.28 support=1.22 resistance=1.48 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=39.29 liquidity=48265028.04 spike=1.11
+- MENA.CA: score=14.05 buy_ready=False sector_rank=4 price=6.68 support=5.75 resistance=7.9 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=53.79 liquidity=2777196.57 spike=0.26
+- MEPA.CA: score=9.33 buy_ready=False sector_rank=17 price=1.32 support=1.25 resistance=1.5 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=48.65 liquidity=3975126.04 spike=0.47
+- MFPC.CA: score=17.76 buy_ready=False sector_rank=14 price=38.2 support=36.02 resistance=45.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=47.13 liquidity=58152090.36 spike=0.31
+- MFSC.CA: score=5.62 buy_ready=False sector_rank=17 price=34.12 support=32.01 resistance=39.48 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.5 liquidity=264088.79 spike=0.2
+- MHOT.CA: score=15.6 buy_ready=False sector_rank=7 price=15.68 support=14.22 resistance=17.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=43.72 liquidity=5671989.23 spike=1.0
+- MICH.CA: score=22.35 buy_ready=False sector_rank=17 price=44.88 support=39.5 resistance=48.5 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=45.78 liquidity=42338177.33 spike=3.62
+- MILS.CA: score=12.4 buy_ready=False sector_rank=17 price=135.97 support=124.0 resistance=163.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=42.41 liquidity=7045557.55 spike=0.93
+- MIPH.CA: score=4.69 buy_ready=False sector_rank=18 price=767.96 support=748.0 resistance=820.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=38.77 liquidity=565218.58 spike=0.57
+- MOED.CA: score=11.75 buy_ready=False sector_rank=17 price=0.52 support=0.44 resistance=0.54 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=62.57 liquidity=4402243.96 spike=0.36
+- MOIL.CA: score=4.09 buy_ready=False sector_rank=19 price=0.66 support=0.64 resistance=0.71 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=37.93 liquidity=25923.22 spike=0.11
+- MOIN.CA: score=7.73 buy_ready=False sector_rank=17 price=29.1 support=29.0 resistance=35.5 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=39.88 liquidity=3376705.84 spike=0.33
+- MOSC.CA: score=10.24 buy_ready=False sector_rank=17 price=280.05 support=250.1 resistance=309.1 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=54.18 liquidity=892519.31 spike=0.09
+- MPCI.CA: score=17.35 buy_ready=False sector_rank=17 price=319.58 support=300.54 resistance=362.04 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=46.25 liquidity=86070240.72 spike=0.9
+- MPCO.CA: score=26.18 buy_ready=False sector_rank=2 price=2.12 support=1.83 resistance=2.58 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=63.79 liquidity=145528225.3 spike=1.39
+- MPRC.CA: score=22.63 buy_ready=False sector_rank=17 price=39.12 support=35.52 resistance=40.8 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=56.88 liquidity=32762294.95 spike=1.64
+- MTIE.CA: score=12.19 buy_ready=False sector_rank=21 price=6.61 support=6.15 resistance=7.72 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.71 liquidity=7698938.17 spike=0.2
+- NAHO.CA: score=-1.64 buy_ready=False sector_rank=17 price=0.12 support=0.12 resistance=0.13 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=27.27 liquidity=3349.24 spike=0.29
+- NCCW.CA: score=10.58 buy_ready=False sector_rank=17 price=5.3 support=5.07 resistance=6.34 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=37.96 liquidity=5226361.99 spike=0.32
+- NEDA.CA: score=7.45 buy_ready=False sector_rank=17 price=2.46 support=2.34 resistance=2.54 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=98523.0 spike=0.7
+- NHPS.CA: score=9.07 buy_ready=False sector_rank=17 price=58.26 support=53.38 resistance=69.97 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=47.67 liquidity=3720716.53 spike=0.64
+- NINH.CA: score=7.3 buy_ready=False sector_rank=17 price=14.83 support=13.71 resistance=18.5 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=42.36 liquidity=1948691.65 spike=0.21
+- NIPH.CA: score=9.13 buy_ready=False sector_rank=18 price=259.45 support=250.01 resistance=364.88 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=29.16 liquidity=104667583.37 spike=0.82
+- OBRI.CA: score=7.22 buy_ready=False sector_rank=17 price=22.63 support=20.25 resistance=26.2 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=48.23 liquidity=1868921.11 spike=0.25
+- OCDI.CA: score=23.27 buy_ready=False sector_rank=4 price=25.47 support=22.16 resistance=26.64 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.5 liquidity=15006184.97 spike=0.52
+- OCPH.CA: score=3.75 buy_ready=False sector_rank=17 price=186.47 support=180.0 resistance=224.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=36.21 liquidity=393451.7 spike=0.1
+- ODIN.CA: score=7.02 buy_ready=False sector_rank=17 price=2.07 support=1.94 resistance=2.28 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=48.72 liquidity=1664145.4 spike=0.26
+- OFH.CA: score=16.35 buy_ready=False sector_rank=17 price=0.74 support=0.67 resistance=0.81 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.64 liquidity=12504593.36 spike=0.82
+- OIH.CA: score=15.59 buy_ready=False sector_rank=16 price=1.58 support=1.46 resistance=1.8 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=43.4 liquidity=25653925.08 spike=0.71
+- OLFI.CA: score=4.27 buy_ready=False sector_rank=11 price=19.69 support=19.5 resistance=21.24 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=34.33 liquidity=5140054.95 spike=0.83
+- ORAS.CA: score=5.0 buy_ready=False sector_rank=20 price=71.05 support=71.05 resistance=71.05 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=0.0 spike=0.0
+- ORHD.CA: score=24.03 buy_ready=False sector_rank=4 price=11.2 support=9.52 resistance=11.41 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=69.71 liquidity=182340084.89 spike=1.88
+- ORWE.CA: score=12.04 buy_ready=False sector_rank=3 price=23.5 support=23.45 resistance=26.75 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=18.15 liquidity=20981317.0 spike=1.32
+- PHAR.CA: score=16.65 buy_ready=False sector_rank=18 price=101.5 support=98.11 resistance=113.97 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=46.53 liquidity=63351022.0 spike=1.26
+- PHDC.CA: score=17.47 buy_ready=False sector_rank=4 price=11.43 support=10.81 resistance=12.8 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=49.82 liquidity=133536590.7 spike=1.1
+- PHTV.CA: score=9.64 buy_ready=False sector_rank=17 price=335.0 support=312.0 resistance=349.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=66.9 liquidity=292455.0 spike=0.28
+- POUL.CA: score=11.13 buy_ready=False sector_rank=11 price=6.81 support=6.63 resistance=10.4 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=30.81 liquidity=29322150.44 spike=0.32
+- PRCL.CA: score=18.37 buy_ready=False sector_rank=10 price=19.48 support=16.78 resistance=23.06 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=56.25 liquidity=21646078.09 spike=0.91
+- PRDC.CA: score=11.57 buy_ready=False sector_rank=4 price=6.45 support=5.8 resistance=7.08 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=52.44 liquidity=4296860.87 spike=0.27
+- PRMH.CA: score=4.83 buy_ready=False sector_rank=17 price=2.04 support=1.98 resistance=2.66 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=27.12 liquidity=6478703.28 spike=0.57
+- RACC.CA: score=11.57 buy_ready=False sector_rank=17 price=8.21 support=6.96 resistance=8.55 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=54.73 liquidity=4214373.64 spike=0.66
+- RAKT.CA: score=1.45 buy_ready=False sector_rank=17 price=20.3 support=20.3 resistance=23.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=0.0 liquidity=515153.08 spike=2.29
+- RAYA.CA: score=27.32 buy_ready=False sector_rank=1 price=6.41 support=5.56 resistance=6.75 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=59.06 liquidity=92408487.21 spike=1.96
+- RMDA.CA: score=13.25 buy_ready=False sector_rank=18 price=5.1 support=4.92 resistance=5.72 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=42.67 liquidity=18352553.66 spike=1.06
+- ROTO.CA: score=9.28 buy_ready=False sector_rank=17 price=31.0 support=29.52 resistance=36.8 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=43.13 liquidity=3923887.0 spike=0.59
+- RREI.CA: score=8.05 buy_ready=False sector_rank=17 price=2.61 support=2.41 resistance=3.06 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=46.74 liquidity=2698896.49 spike=0.35
+- RTVC.CA: score=9.35 buy_ready=False sector_rank=17 price=3.11 support=2.79 resistance=3.15 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=0.0 spike=0.0
+- RUBX.CA: score=16.35 buy_ready=False sector_rank=17 price=12.74 support=12.03 resistance=15.98 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=45.02 liquidity=25444900.84 spike=0.67
+- SAUD.CA: score=21.02 buy_ready=False sector_rank=5 price=22.57 support=21.6 resistance=24.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=39.93 liquidity=17434376.82 spike=0.81
+- SCEM.CA: score=18.37 buy_ready=False sector_rank=10 price=97.61 support=92.17 resistance=106.55 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=49.92 liquidity=12714190.63 spike=0.3
+- SCFM.CA: score=3.64 buy_ready=False sector_rank=17 price=201.16 support=196.6 resistance=240.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=23.56 liquidity=4392932.16 spike=1.45
+- SCTS.CA: score=12.27 buy_ready=False sector_rank=8 price=494.91 support=445.25 resistance=563.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=55.34 liquidity=3719248.68 spike=0.63
+- SDTI.CA: score=21.35 buy_ready=False sector_rank=17 price=90.25 support=80.22 resistance=97.96 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=56.85 liquidity=11783220.5 spike=0.44
+- SEIG.CA: score=9.4 buy_ready=False sector_rank=17 price=219.45 support=211.5 resistance=254.5 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=36.83 liquidity=2046810.12 spike=0.45
+- SIPC.CA: score=14.35 buy_ready=False sector_rank=17 price=4.68 support=4.57 resistance=5.89 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=36.93 liquidity=16021628.41 spike=0.6
+- SKPC.CA: score=15.76 buy_ready=False sector_rank=14 price=14.7 support=13.85 resistance=15.55 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=48.05 liquidity=16408830.69 spike=0.46
+- SMFR.CA: score=26.35 buy_ready=False sector_rank=17 price=236.85 support=201.0 resistance=255.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=65.16 liquidity=40449007.19 spike=4.32
+- SNFC.CA: score=25.51 buy_ready=False sector_rank=17 price=11.75 support=11.0 resistance=11.75 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=62.16 liquidity=18760907.75 spike=2.08
+- SPIN.CA: score=17.95 buy_ready=False sector_rank=3 price=15.51 support=13.79 resistance=16.48 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=57.08 liquidity=3552627.59 spike=0.71
+- SPMD.CA: score=7.82 buy_ready=False sector_rank=17 price=0.32 support=0.31 resistance=0.37 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=44.83 liquidity=2465802.74 spike=0.4
+- SUGR.CA: score=26.25 buy_ready=False sector_rank=11 price=54.42 support=47.2 resistance=55.99 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=62.98 liquidity=52447109.98 spike=2.06
+- SVCE.CA: score=17.35 buy_ready=False sector_rank=17 price=9.01 support=8.4 resistance=10.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=43.83 liquidity=43288780.36 spike=0.8
+- SWDY.CA: score=18.71 buy_ready=False sector_rank=13 price=116.86 support=112.02 resistance=123.45 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=42.28 liquidity=56186171.43 spike=1.43
+- TALM.CA: score=9.71 buy_ready=False sector_rank=8 price=19.98 support=19.15 resistance=21.5 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=42.61 liquidity=4158956.78 spike=0.39
+- TMGH.CA: score=23.07 buy_ready=False sector_rank=4 price=89.89 support=76.6 resistance=90.5 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=68.15 liquidity=389713507.96 spike=1.4
+- TRTO.CA: score=4.35 buy_ready=False sector_rank=17 price=0.06 support=0.06 resistance=0.06 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.0 liquidity=900.0 spike=0.32
+- UEFM.CA: score=-1.26 buy_ready=False sector_rank=17 price=465.92 support=463.5 resistance=540.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=25.78 liquidity=383918.09 spike=0.35
+- UEGC.CA: score=15.35 buy_ready=False sector_rank=17 price=1.42 support=1.37 resistance=1.59 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=41.46 liquidity=13428786.23 spike=0.65
+- UNIP.CA: score=15.57 buy_ready=False sector_rank=17 price=0.33 support=0.28 resistance=0.34 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=59.46 liquidity=4218941.32 spike=0.76
+- UNIT.CA: score=12.93 buy_ready=False sector_rank=4 price=16.59 support=14.16 resistance=19.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.64 liquidity=2662213.91 spike=0.63
+- WCDF.CA: score=0.4 buy_ready=False sector_rank=17 price=498.12 support=466.66 resistance=565.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=32.6 liquidity=43336.44 spike=0.05
+- WKOL.CA: score=6.86 buy_ready=False sector_rank=17 price=166.34 support=160.06 resistance=193.0 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=42.18 liquidity=1505376.97 spike=0.32
+- ZEOT.CA: score=11.72 buy_ready=False sector_rank=17 price=12.94 support=10.75 resistance=13.98 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=68.39 liquidity=2369896.22 spike=0.12
+- ZMID.CA: score=20.27 buy_ready=False sector_rank=4 price=6.84 support=6.01 resistance=7.2 source=Yahoo Finance as_of=2026-12-06T22:00:00+00:00 freshness=FRESH RSI=50.51 liquidity=51763746.31 spike=0.58
 
 ## Backtesting Lite
-- FWRY.CA: 180d return=4.02%, max drawdown=-25.88%, MA20>MA50 days last20=0, as_of=2026-12-05T22:00:00+00:00
-- SUGR.CA: 180d return=20.14%, max drawdown=-22.61%, MA20>MA50 days last20=1, as_of=2026-12-05T22:00:00+00:00
-- MPCO.CA: 180d return=31.65%, max drawdown=-42.18%, MA20>MA50 days last20=0, as_of=2026-12-05T22:00:00+00:00
+- RAYA.CA: 180d return=11.87%, max drawdown=-37.27%, MA20>MA50 days last20=3, as_of=2026-12-06T22:00:00+00:00
+- SMFR.CA: 180d return=35.58%, max drawdown=-38.43%, MA20>MA50 days last20=7, as_of=2026-12-06T22:00:00+00:00
+- SUGR.CA: 180d return=20.72%, max drawdown=-22.61%, MA20>MA50 days last20=2, as_of=2026-12-06T22:00:00+00:00
 - These checks are historical context only, not a prediction or guarantee.
 
 ## Evidence
-- FWRY.CA: status=REJECTED_TICKER_MISMATCH latest=n/a age_days=n/a sources=0 expected=Fawry For Banking Technology and Electronic Payments summary=Evidence rejected for FWRY.CA: source text did not clearly match FWRY.CA / Fawry For Banking Technology and Electronic Payments.
+- RAYA.CA: status=REJECTED_TICKER_MISMATCH latest=n/a age_days=n/a sources=0 expected=Raya Holding summary=Evidence rejected for RAYA.CA: source text did not clearly match RAYA.CA / Raya Holding.
+- SMFR.CA: status=REJECTED_TICKER_MISMATCH latest=n/a age_days=n/a sources=0 expected=Samad Misr EGYFERT.S.A.E summary=Evidence rejected for SMFR.CA: source text did not clearly match SMFR.CA / Samad Misr EGYFERT.S.A.E.
 - SUGR.CA: status=REJECTED_TICKER_MISMATCH latest=n/a age_days=n/a sources=0 expected=Delta Sugar summary=Evidence rejected for SUGR.CA: source text did not clearly match SUGR.CA / Delta Sugar.
 - MPCO.CA: status=REJECTED_TICKER_MISMATCH latest=n/a age_days=n/a sources=0 expected=Mansoura Poultry summary=Evidence rejected for MPCO.CA: source text did not clearly match MPCO.CA / Mansoura Poultry.
-- RAYA.CA: status=REJECTED_TICKER_MISMATCH latest=n/a age_days=n/a sources=0 expected=Raya Holding summary=Evidence rejected for RAYA.CA: source text did not clearly match RAYA.CA / Raya Holding.
-- SDTI.CA: status=REJECTED_TICKER_MISMATCH latest=n/a age_days=n/a sources=0 expected=SHARM DREAMS Co. for Touristic Investment S.A.E summary=Evidence rejected for SDTI.CA: source text did not clearly match SDTI.CA / SHARM DREAMS Co. for Touristic Investment S.A.E.
-- ARAB.CA: status=REJECTED_TICKER_MISMATCH latest=n/a age_days=n/a sources=0 expected=Arab Developers Holding summary=Evidence rejected for ARAB.CA: source text did not clearly match ARAB.CA / Arab Developers Holding.
-- EMFD.CA: status=REJECTED_TICKER_MISMATCH latest=n/a age_days=n/a sources=0 expected=Emaar Misr for Development summary=Evidence rejected for EMFD.CA: source text did not clearly match EMFD.CA / Emaar Misr for Development.
-- OCDI.CA: status=REJECTED_TICKER_MISMATCH latest=n/a age_days=n/a sources=0 expected=Sixth of October Development and Investment summary=Evidence rejected for OCDI.CA: source text did not clearly match OCDI.CA / Sixth of October Development and Investment.
+- SNFC.CA: status=REJECTED_TICKER_MISMATCH latest=n/a age_days=n/a sources=0 expected=Sharkia National Company for Food Security summary=Evidence rejected for SNFC.CA: source text did not clearly match SNFC.CA / Sharkia National Company for Food Security.
+- ACGC.CA: status=REJECTED_TICKER_MISMATCH latest=n/a age_days=n/a sources=0 expected=Arab Cotton Ginning summary=Evidence rejected for ACGC.CA: source text did not clearly match ACGC.CA / Arab Cotton Ginning.
+- KABO.CA: status=REJECTED_TICKER_MISMATCH latest=n/a age_days=n/a sources=0 expected=El Nasr Clothing and Textiles summary=Evidence rejected for KABO.CA: source text did not clearly match KABO.CA / El Nasr Clothing and Textiles.
+- IFAP.CA: status=REJECTED_TICKER_MISMATCH latest=n/a age_days=n/a sources=0 expected=International Agricultural Products summary=Evidence rejected for IFAP.CA: source text did not clearly match IFAP.CA / International Agricultural Products.
 
 ## Warnings
 - OpenRouter API error: 404
-- Mubasher stock page returned no evidence titles for FWRY.CA.
-- No Yahoo or Mubasher evidence found for FWRY.CA.
-- Evidence rejected for FWRY.CA: source text did not clearly match FWRY.CA / Fawry For Banking Technology and Electronic Payments.
+- Mubasher stock page returned no evidence titles for RAYA.CA.
+- No Yahoo or Mubasher evidence found for RAYA.CA.
+- Evidence rejected for RAYA.CA: source text did not clearly match RAYA.CA / Raya Holding.
 - Gemini grounding skipped because market regime is defensive; local fallback evidence used.
+- Mubasher stock page returned no evidence titles for SMFR.CA.
+- No Yahoo or Mubasher evidence found for SMFR.CA.
+- Evidence rejected for SMFR.CA: source text did not clearly match SMFR.CA / Samad Misr EGYFERT.S.A.E.
 - Mubasher stock page returned no evidence titles for SUGR.CA.
 - No Yahoo or Mubasher evidence found for SUGR.CA.
 - Evidence rejected for SUGR.CA: source text did not clearly match SUGR.CA / Delta Sugar.
 - Mubasher stock page returned no evidence titles for MPCO.CA.
 - No Yahoo or Mubasher evidence found for MPCO.CA.
 - Evidence rejected for MPCO.CA: source text did not clearly match MPCO.CA / Mansoura Poultry.
-- Mubasher stock page returned no evidence titles for RAYA.CA.
-- No Yahoo or Mubasher evidence found for RAYA.CA.
-- Evidence rejected for RAYA.CA: source text did not clearly match RAYA.CA / Raya Holding.
-- Mubasher stock page returned no evidence titles for SDTI.CA.
-- No Yahoo or Mubasher evidence found for SDTI.CA.
-- Evidence rejected for SDTI.CA: source text did not clearly match SDTI.CA / SHARM DREAMS Co. for Touristic Investment S.A.E.
-- Mubasher stock page returned no evidence titles for ARAB.CA.
-- No Yahoo or Mubasher evidence found for ARAB.CA.
-- Evidence rejected for ARAB.CA: source text did not clearly match ARAB.CA / Arab Developers Holding.
-- Mubasher stock page returned no evidence titles for EMFD.CA.
-- No Yahoo or Mubasher evidence found for EMFD.CA.
-- Evidence rejected for EMFD.CA: source text did not clearly match EMFD.CA / Emaar Misr for Development.
-- Mubasher stock page returned no evidence titles for OCDI.CA.
-- No Yahoo or Mubasher evidence found for OCDI.CA.
-- Evidence rejected for OCDI.CA: source text did not clearly match OCDI.CA / Sixth of October Development and Investment.
+- Mubasher stock page returned no evidence titles for SNFC.CA.
+- No Yahoo or Mubasher evidence found for SNFC.CA.
+- Evidence rejected for SNFC.CA: source text did not clearly match SNFC.CA / Sharkia National Company for Food Security.
+- Mubasher stock page returned no evidence titles for ACGC.CA.
+- No Yahoo or Mubasher evidence found for ACGC.CA.
+- Evidence rejected for ACGC.CA: source text did not clearly match ACGC.CA / Arab Cotton Ginning.
+- Mubasher stock page returned no evidence titles for KABO.CA.
+- No Yahoo or Mubasher evidence found for KABO.CA.
+- Evidence rejected for KABO.CA: source text did not clearly match KABO.CA / El Nasr Clothing and Textiles.
+- Mubasher stock page returned no evidence titles for IFAP.CA.
+- No Yahoo or Mubasher evidence found for IFAP.CA.
+- Evidence rejected for IFAP.CA: source text did not clearly match IFAP.CA / International Agricultural Products.
