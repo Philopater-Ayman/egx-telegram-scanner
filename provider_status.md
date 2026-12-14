@@ -1,55 +1,52 @@
 # Provider Status
 
-Generated UTC: 2026-12-14T06:38:05.154067+00:00
-Generated Cairo: 2026-12-14 08:38
-- Scan phase: Evening tomorrow plan
-- Run timing: target 19:30 Cairo | generated Cairo 2026-12-14 08:38 | cron 30 16 * * 0-4
-- Trigger: scheduled cron=30 16 * * 0-4 mapped to evening_plan; Cairo now 2026-12-14 08:35
+Generated UTC: 2026-12-14T23:25:52.539277+00:00
+Generated Cairo: 2026-12-15 01:25
+- Scan phase: Pre-market risk check
+- Run timing: target 08:45 Cairo | generated Cairo 2026-12-15 01:25 | cron 45 5 * * 0-4
+- Trigger: scheduled cron=45 5 * * 0-4 mapped to pre_market; Cairo now 2026-12-15 01:21
 
 - Macro source: Market context unavailable
 - Macro freshness: MISSING
 - Macro trend: Unavailable
-- Market regime: EGX30 BEARISH / EGX70 BEARISH / sector breadth 19.05% / risk mode DEFENSIVE_NO_NEW_BUY
-- Market data: 184/184 tickers have tradeable current/delayed price data
-- Mubasher delayed current rows used: 0/184
-- Current/Yahoo technical mismatches blocked: 0/184
-- DirectFN public table health only, not trusted for action tickets: 144 rows | as_of=2026-12-14T06:35:09.471338+00:00 | error=none
-- Data quality issues: 6
+- Market regime: EGX30 BEARISH / EGX70 BEARISH / sector breadth 14.29% / risk mode DEFENSIVE_NO_NEW_BUY
+- Market data: 187/187 tickers have tradeable current/delayed price data
+- Mubasher delayed current rows used: 0/187
+- Current/Yahoo technical mismatches blocked: 0/187
+- DirectFN public table health only, not trusted for action tickets: 259 rows | as_of=2026-12-14T23:21:46.458105+00:00 | error=none
+- Data quality issues: 3
 - Evidence sources found: 0
 - AI narrative: OpenRouter ERROR (openai/gpt-oss-120b:free)
 - Telegram sent on latest run: True
-- Latest ticket id(s): 20261214T063805Z_HOLD_NONE
+- Latest ticket id(s): 20261214T232552Z_HOLD_NONE
 - Latest history write(s): /home/runner/work/egx-telegram-scanner/egx-telegram-scanner/trade_history.csv
 
 ## Warnings
 - EKHO.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - ANFI.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - ARVA.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
-- GTWL.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
-- INFI.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
-- MPRC.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
-- Mubasher stock page returned no evidence titles for CSAG.CA.
-- No Yahoo or Mubasher evidence found for CSAG.CA.
-- Evidence rejected for CSAG.CA: source text did not clearly match CSAG.CA / Canal Shipping Agencies.
+- Mubasher stock page returned no evidence titles for IFAP.CA.
+- No Yahoo or Mubasher evidence found for IFAP.CA.
+- Evidence rejected for IFAP.CA: source text did not clearly match IFAP.CA / International Agricultural Products.
 - Gemini grounding skipped because market regime is defensive; local fallback evidence used.
-- Mubasher stock page returned no evidence titles for MPCO.CA.
-- No Yahoo or Mubasher evidence found for MPCO.CA.
-- Evidence rejected for MPCO.CA: source text did not clearly match MPCO.CA / Mansoura Poultry.
-- Mubasher stock page returned no evidence titles for SAUD.CA.
-- No Yahoo or Mubasher evidence found for SAUD.CA.
-- Evidence rejected for SAUD.CA: source text did not clearly match SAUD.CA / Al Baraka Bank Egypt.
 - Mubasher stock page returned no evidence titles for GIHD.CA.
 - No Yahoo or Mubasher evidence found for GIHD.CA.
 - Evidence rejected for GIHD.CA: source text did not clearly match GIHD.CA / Gharbia Islamic Housing Development Company.
-- Mubasher stock page returned no evidence titles for EPCO.CA.
-- No Yahoo or Mubasher evidence found for EPCO.CA.
-- Evidence rejected for EPCO.CA: source text did not clearly match EPCO.CA / Egypt for Poultry.
+- Mubasher stock page returned no evidence titles for SUGR.CA.
+- No Yahoo or Mubasher evidence found for SUGR.CA.
+- Evidence rejected for SUGR.CA: source text did not clearly match SUGR.CA / Delta Sugar.
 - Mubasher stock page returned no evidence titles for RAYA.CA.
 - No Yahoo or Mubasher evidence found for RAYA.CA.
 - Evidence rejected for RAYA.CA: source text did not clearly match RAYA.CA / Raya Holding.
-- Mubasher stock page returned no evidence titles for EBSC.CA.
-- No Yahoo or Mubasher evidence found for EBSC.CA.
-- Evidence rejected for EBSC.CA: source text did not clearly match EBSC.CA / Osool ESB Securities Brokerage.
-- Mubasher stock page returned no evidence titles for ETRS.CA.
-- No Yahoo or Mubasher evidence found for ETRS.CA.
-- Evidence rejected for ETRS.CA: source text did not clearly match ETRS.CA / Egyptian Transport and Commercial Services Company S.A.E..
+- Mubasher stock page returned no evidence titles for MPCO.CA.
+- No Yahoo or Mubasher evidence found for MPCO.CA.
+- Evidence rejected for MPCO.CA: source text did not clearly match MPCO.CA / Mansoura Poultry.
+- Mubasher stock page returned no evidence titles for FWRY.CA.
+- No Yahoo or Mubasher evidence found for FWRY.CA.
+- Evidence rejected for FWRY.CA: source text did not clearly match FWRY.CA / Fawry For Banking Technology and Electronic Payments.
+- Mubasher stock page returned no evidence titles for ZEOT.CA.
+- No Yahoo or Mubasher evidence found for ZEOT.CA.
+- Evidence rejected for ZEOT.CA: source text did not clearly match ZEOT.CA / Extracted Oil & Derivatives Co..
+- Mubasher stock page returned no evidence titles for CCRS.CA.
+- No Yahoo or Mubasher evidence found for CCRS.CA.
+- Evidence rejected for CCRS.CA: source text did not clearly match CCRS.CA / Gulf Canadian Company for Arab Real Estate Investment.
