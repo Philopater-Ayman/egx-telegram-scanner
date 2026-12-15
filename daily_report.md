@@ -1,10 +1,10 @@
 # Telegram-First EGX Scanner Report
 
-Scan phase: Open liquidity confirmation
-Generated UTC: 2026-12-15T01:30:36.583503+00:00
-Generated Cairo: 2026-12-15 03:30
-Run timing: target 09:15 Cairo | generated Cairo 2026-12-15 03:30 | cron 15 6 * * 0-4
-Trigger: scheduled cron=15 6 * * 0-4 mapped to open_confirm; Cairo now 2026-12-15 03:24
+Scan phase: Intraday liquidity update
+Generated UTC: 2026-12-15T04:32:46.891832+00:00
+Generated Cairo: 2026-12-15 06:32
+Run timing: target 11:00 Cairo | generated Cairo 2026-12-15 06:32 | cron 0 8 * * 0-4
+Trigger: scheduled cron=0 8 * * 0-4 mapped to intraday; Cairo now 2026-12-15 06:20
 
 ## Control Center
 - Action tickets: 0 prioritized signal(s)
@@ -297,7 +297,7 @@ Trigger: scheduled cron=15 6 * * 0-4 mapped to open_confirm; Cairo now 2026-12-1
 - Mubasher stock page returned no evidence titles for SUGR.CA.
 - No Yahoo or Mubasher evidence found for SUGR.CA.
 - Evidence rejected for SUGR.CA: source text did not clearly match SUGR.CA / Delta Sugar.
-- Mubasher stock page returned no evidence titles for RAYA.CA.
+- Mubasher stock-page evidence failed for RAYA.CA: 404 Client Error: Not Found for url: https://english.mubasher.info/markets/EGX/stocks/RAYA
 - No Yahoo or Mubasher evidence found for RAYA.CA.
 - Evidence rejected for RAYA.CA: source text did not clearly match RAYA.CA / Raya Holding.
 - Mubasher stock page returned no evidence titles for MPCO.CA.
