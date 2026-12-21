@@ -1,10 +1,10 @@
 # Automation Status
 
-Generated UTC: 2026-12-21T17:31:46.110980+00:00
-Generated Cairo: 2026-12-21 19:31
-Scan phase: Intraday liquidity update
-Run timing: target 11:00 Cairo | generated Cairo 2026-12-21 19:31 | cron 0 8 * * 0-4
-Trigger: scheduled cron=0 8 * * 0-4 mapped to intraday; Cairo now 2026-12-21 19:28
+Generated UTC: 2026-12-21T21:16:39.378294+00:00
+Generated Cairo: 2026-12-21 23:16
+Scan phase: Post-close tomorrow tickets
+Run timing: target 15:30 Cairo | generated Cairo 2026-12-21 23:16 | cron 30 12 * * 0-4
+Trigger: scheduled cron=30 12 * * 0-4 mapped to post_close; Cairo now 2026-12-21 23:11
 Market calendar: OPEN | Default Sunday-Thursday calendar | 10:00-14:30
 Telegram sent: True
 
@@ -16,9 +16,9 @@ Telegram sent: True
 - 19:30 Cairo: tomorrow plan
 
 ## Data Health
-- Tradeable delayed/current price rows: 186/186
-- Mubasher delayed current rows used: 0/186
-- Current/Yahoo technical mismatches blocked: 0/186
+- Tradeable delayed/current price rows: 185/185
+- Mubasher delayed current rows used: 0/185
+- Current/Yahoo technical mismatches blocked: 0/185
 - DirectFN public table rows available, health only: 252
-- DirectFN public table as of: 2026-12-21T17:28:44.608681+00:00
+- DirectFN public table as of: 2026-12-21T21:11:43.884781+00:00
 - DirectFN error: none
