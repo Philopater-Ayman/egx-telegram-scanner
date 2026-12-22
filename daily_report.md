@@ -1,10 +1,10 @@
 # Telegram-First EGX Scanner Report
 
-Scan phase: Intraday liquidity update
-Generated UTC: 2026-12-22T15:33:57.745732+00:00
-Generated Cairo: 2026-12-22 17:33
-Run timing: target 11:00 Cairo | generated Cairo 2026-12-22 17:33 | cron 0 8 * * 0-4
-Trigger: scheduled cron=0 8 * * 0-4 mapped to intraday; Cairo now 2026-12-22 17:29
+Scan phase: Post-close tomorrow tickets
+Generated UTC: 2026-12-22T19:34:40.525242+00:00
+Generated Cairo: 2026-12-22 21:34
+Run timing: target 15:30 Cairo | generated Cairo 2026-12-22 21:34 | cron 30 12 * * 0-4
+Trigger: scheduled cron=30 12 * * 0-4 mapped to post_close; Cairo now 2026-12-22 21:30
 
 ## Control Center
 - Action tickets: 0 prioritized signal(s)
