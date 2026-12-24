@@ -1,10 +1,10 @@
 # Telegram-First EGX Scanner Report
 
-Scan phase: Post-close tomorrow tickets
-Generated UTC: 2026-12-24T19:07:05.436216+00:00
-Generated Cairo: 2026-12-24 21:07
-Run timing: target 15:30 Cairo | generated Cairo 2026-12-24 21:07 | cron 30 12 * * 0-4
-Trigger: scheduled cron=30 12 * * 0-4 mapped to post_close; Cairo now 2026-12-24 21:01
+Scan phase: Evening tomorrow plan
+Generated UTC: 2026-12-24T21:27:26.861184+00:00
+Generated Cairo: 2026-12-24 23:27
+Run timing: target 19:30 Cairo | generated Cairo 2026-12-24 23:27 | cron 30 16 * * 0-4
+Trigger: scheduled cron=30 16 * * 0-4 mapped to evening_plan; Cairo now 2026-12-24 23:22
 
 ## Control Center
 - Action tickets: 0 prioritized signal(s)
