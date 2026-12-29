@@ -1,54 +1,53 @@
 # Provider Status
 
-Generated UTC: 2026-12-29T00:52:41.322811+00:00
-Generated Cairo: 2026-12-29 02:52
-- Scan phase: Evening tomorrow plan
-- Run timing: target 19:30 Cairo | generated Cairo 2026-12-29 02:52 | cron 30 16 * * 0-4
-- Trigger: scheduled cron=30 16 * * 0-4 mapped to evening_plan; Cairo now 2026-12-29 02:41
+Generated UTC: 2026-12-29T13:57:34.563998+00:00
+Generated Cairo: 2026-12-29 15:57
+- Scan phase: Pre-market risk check
+- Run timing: target 08:45 Cairo | generated Cairo 2026-12-29 15:57 | cron 45 5 * * 0-4
+- Trigger: scheduled cron=45 5 * * 0-4 mapped to pre_market; Cairo now 2026-12-29 15:56
 
 - Macro source: Market context unavailable
 - Macro freshness: MISSING
 - Macro trend: Unavailable
-- Market regime: EGX30 BEARISH / EGX70 BEARISH / sector breadth 28.57% / risk mode DEFENSIVE_NO_NEW_BUY
-- Market data: 185/185 tickers have tradeable current/delayed price data
-- Mubasher delayed current rows used: 0/185
-- Current/Yahoo technical mismatches blocked: 0/185
-- DirectFN public table health only, not trusted for action tickets: 258 rows | as_of=2026-12-29T00:52:41.318302+00:00 | error=none
-- Data quality issues: 5
+- Market regime: EGX30 BEARISH / EGX70 BEARISH / sector breadth 33.33% / risk mode DEFENSIVE_NO_NEW_BUY
+- Market data: 186/186 tickers have tradeable current/delayed price data
+- Mubasher delayed current rows used: 0/186
+- Current/Yahoo technical mismatches blocked: 0/186
+- DirectFN public table health only, not trusted for action tickets: 255 rows | as_of=2026-12-29T13:56:38.583236+00:00 | error=none
+- Data quality issues: 4
 - Evidence sources found: 0
 - AI narrative: OpenRouter ERROR (openai/gpt-oss-120b:free)
 - Telegram sent on latest run: True
-- Latest ticket id(s): 20261229T005240Z_HOLD_NONE
+- Latest ticket id(s): 20261229T135734Z_HOLD_NONE
 - Latest history write(s): /home/runner/work/egx-telegram-scanner/egx-telegram-scanner/trade_history.csv
 
 ## Warnings
-- EFIH.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
+- SKPC.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - EKHO.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - ANFI.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - ARVA.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
-- GTWL.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
-- Mubasher stock page returned no evidence titles for ELEC.CA.
-- No Yahoo or Mubasher evidence found for ELEC.CA.
-- Evidence rejected for ELEC.CA: source text did not clearly match ELEC.CA / Electro Cable Egypt.
+- Mubasher stock-page evidence failed for MHOT.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/MHOT
+- No Yahoo or Mubasher evidence found for MHOT.CA.
+- Evidence rejected for MHOT.CA: source text did not clearly match MHOT.CA / Misr Hotels.
 - Gemini grounding skipped because market regime is defensive; local fallback evidence used.
-- Mubasher stock page returned no evidence titles for KABO.CA.
-- No Yahoo or Mubasher evidence found for KABO.CA.
-- Evidence rejected for KABO.CA: source text did not clearly match KABO.CA / El Nasr Clothing and Textiles.
-- Mubasher stock page returned no evidence titles for OLFI.CA.
-- No Yahoo or Mubasher evidence found for OLFI.CA.
-- Evidence rejected for OLFI.CA: source text did not clearly match OLFI.CA / Obour Land For Food Industries.
-- Mubasher stock page returned no evidence titles for SVCE.CA.
-- No Yahoo or Mubasher evidence found for SVCE.CA.
-- Evidence rejected for SVCE.CA: source text did not clearly match SVCE.CA / South Valley Cement Company.
-- Mubasher stock page returned no evidence titles for CCAP.CA.
-- No Yahoo or Mubasher evidence found for CCAP.CA.
-- Evidence rejected for CCAP.CA: source text did not clearly match CCAP.CA / Qalaa Holdings.
-- Mubasher stock page returned no evidence titles for COSG.CA.
-- No Yahoo or Mubasher evidence found for COSG.CA.
-- Evidence rejected for COSG.CA: source text did not clearly match COSG.CA / Cairo Oil & Soap Company.
-- Mubasher stock page returned no evidence titles for ICID.CA.
-- No Yahoo or Mubasher evidence found for ICID.CA.
-- Evidence rejected for ICID.CA: source text did not clearly match ICID.CA / International Co. For Investment & Development.
-- Mubasher stock page returned no evidence titles for MPCO.CA.
-- No Yahoo or Mubasher evidence found for MPCO.CA.
-- Evidence rejected for MPCO.CA: source text did not clearly match MPCO.CA / Mansoura Poultry.
+- Mubasher stock-page evidence failed for OFH.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/OFH
+- No Yahoo or Mubasher evidence found for OFH.CA.
+- Evidence rejected for OFH.CA: source text did not clearly match OFH.CA / O B Financial Holding S.A.E.
+- Mubasher stock-page evidence failed for SUGR.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/SUGR
+- No Yahoo or Mubasher evidence found for SUGR.CA.
+- Evidence rejected for SUGR.CA: source text did not clearly match SUGR.CA / Delta Sugar.
+- Mubasher stock-page evidence failed for RAYA.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/RAYA
+- No Yahoo or Mubasher evidence found for RAYA.CA.
+- Evidence rejected for RAYA.CA: source text did not clearly match RAYA.CA / Raya Holding.
+- Mubasher stock-page evidence failed for EFIH.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/EFIH
+- No Yahoo or Mubasher evidence found for EFIH.CA.
+- Evidence rejected for EFIH.CA: source text did not clearly match EFIH.CA / E-Finance For Digital and Financial Investments.
+- Mubasher stock-page evidence failed for IFAP.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/IFAP
+- No Yahoo or Mubasher evidence found for IFAP.CA.
+- Evidence rejected for IFAP.CA: source text did not clearly match IFAP.CA / International Agricultural Products.
+- Mubasher stock-page evidence failed for OIH.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/OIH
+- No Yahoo or Mubasher evidence found for OIH.CA.
+- Evidence rejected for OIH.CA: source text did not clearly match OIH.CA / Orascom Investment Holding.
+- Mubasher stock-page evidence failed for CIRA.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/CIRA
+- No Yahoo or Mubasher evidence found for CIRA.CA.
+- Evidence rejected for CIRA.CA: source text did not clearly match CIRA.CA / Cairo Investment and Real Estate Development.
