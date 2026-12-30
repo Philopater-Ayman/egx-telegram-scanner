@@ -1,30 +1,31 @@
 # Provider Status
 
-Generated UTC: 2026-12-30T13:09:09.389659+00:00
-Generated Cairo: 2026-12-30 15:09
-- Scan phase: Pre-market risk check
-- Run timing: target 08:45 Cairo | generated Cairo 2026-12-30 15:09 | cron 45 5 * * 0-4
-- Trigger: scheduled cron=45 5 * * 0-4 mapped to pre_market; Cairo now 2026-12-30 15:08
+Generated UTC: 2026-12-30T14:09:45.836325+00:00
+Generated Cairo: 2026-12-30 16:09
+- Scan phase: Open liquidity confirmation
+- Run timing: target 09:15 Cairo | generated Cairo 2026-12-30 16:09 | cron 15 6 * * 0-4
+- Trigger: scheduled cron=15 6 * * 0-4 mapped to open_confirm; Cairo now 2026-12-30 16:08
 
 - Macro source: Market context unavailable
 - Macro freshness: MISSING
 - Macro trend: Unavailable
 - Market regime: EGX30 BEARISH / EGX70 BEARISH / sector breadth 33.33% / risk mode DEFENSIVE_NO_NEW_BUY
-- Market data: 187/187 tickers have tradeable current/delayed price data
-- Mubasher delayed current rows used: 0/187
-- Current/Yahoo technical mismatches blocked: 0/187
-- DirectFN public table health only, not trusted for action tickets: 259 rows | as_of=2026-12-30T13:08:21.554948+00:00 | error=none
-- Data quality issues: 3
+- Market data: 186/186 tickers have tradeable current/delayed price data
+- Mubasher delayed current rows used: 0/186
+- Current/Yahoo technical mismatches blocked: 0/186
+- DirectFN public table health only, not trusted for action tickets: 259 rows | as_of=2026-12-30T14:08:45.287979+00:00 | error=none
+- Data quality issues: 4
 - Evidence sources found: 0
 - AI narrative: OpenRouter ERROR (openai/gpt-oss-120b:free)
 - Telegram sent on latest run: True
-- Latest ticket id(s): 20261230T130909Z_HOLD_NONE
+- Latest ticket id(s): 20261230T140945Z_HOLD_NONE
 - Latest history write(s): /home/runner/work/egx-telegram-scanner/egx-telegram-scanner/trade_history.csv
 
 ## Warnings
 - EKHO.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - ANFI.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - ARVA.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
+- GTWL.CA: No usable market data returned. Check Yahoo symbol or add a manual fallback row.
 - Mubasher stock-page evidence failed for IFAP.CA: 403 Client Error: Forbidden for url: https://english.mubasher.info/markets/EGX/stocks/IFAP
 - No Yahoo or Mubasher evidence found for IFAP.CA.
 - Evidence rejected for IFAP.CA: source text did not clearly match IFAP.CA / International Agricultural Products.
